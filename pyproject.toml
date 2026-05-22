@@ -1,0 +1,34 @@
+[project]
+name = "polymarket-tennis-lab"
+version = "0.1.0"
+description = "Paper collector for Polymarket tennis match split-exit strategy research"
+requires-python = ">=3.11"
+dependencies = [
+    "httpx>=0.27",
+]
+
+[project.optional-dependencies]
+realtrade = [
+    "keyring>=25.0",
+    "py-clob-client-v2>=1.0.0",
+    "web3>=6.0,<8",
+    "eth-account>=0.10",
+    "py-builder-relayer-client>=0.0.1",
+]
+
+[project.scripts]
+tennis-lab-collect = "tennis_lab.collect:main"
+tennis-lab-falcon-backtest = "tennis_lab.falcon_backtest:main"
+tennis-lab-price-history-backtest = "tennis_lab.price_history_backtest:main"
+tennis-lab-price-path-backfill = "tennis_lab.price_path_backfill:main"
+tennis-lab-strategy-optimizer = "tennis_lab.strategy_optimizer:main"
+tennis-lab-live = "tennis_lab.live:main"
+tennis-lab-recover-direct-split = "tennis_lab.recover:main"
+tennis-lab-setup-creds = "tennis_lab.setup_creds:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tennis_lab"]

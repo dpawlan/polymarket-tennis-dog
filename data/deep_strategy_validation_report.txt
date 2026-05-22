@@ -1,0 +1,114 @@
+entries=29860 configs=25905
+
+TOP ROBUST BY TOTAL (n>=500 median>=0)
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.40 target=0.500 n=4645 total=$12803.38 avg=$2.756 roi=55.13% med=$1.494 win=54.06% hit=54.06%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.40 target=0.475 n=4645 total=$12430.88 avg=$2.676 roi=53.52% med=$1.250 win=57.18% hit=57.18%
+dog_tp_no_fallback anchor=start-1h vol=all filter=all target=0.500 n=6834 total=$12346.73 avg=$1.807 roi=36.13% med=$0.618 win=64.22% hit=64.22%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.50 target=0.500 n=6834 total=$12346.73 avg=$1.807 roi=36.13% med=$0.618 win=64.22% hit=64.22%
+dog_tp_no_fallback anchor=start-1h vol=all filter=all target=0.475 n=6270 total=$12107.35 avg=$1.931 roi=38.62% med=$0.588 win=65.14% hit=65.14%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.50 target=0.475 n=6270 total=$12107.35 avg=$1.931 roi=38.62% med=$0.588 win=65.14% hit=65.14%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.40 target=0.450 n=4645 total=$11632.80 avg=$2.504 roi=50.09% med=$1.000 win=59.81% hit=59.81%
+dog_tp_no_fallback anchor=start-1h vol=all filter=all target=0.450 n=5785 total=$11472.55 avg=$1.983 roi=39.66% med=$0.556 win=66.08% hit=66.08%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.50 target=0.450 n=5785 total=$11472.55 avg=$1.983 roi=39.66% med=$0.556 win=66.08% hit=66.08%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.30 target=0.425 n=2559 total=$11438.28 avg=$4.470 roi=89.40% med=$2.203 win=50.88% hit=50.88%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.40 target=0.425 n=4645 total=$10822.02 avg=$2.330 roi=46.60% med=$0.822 win=62.93% hit=62.93%
+dog_tp_no_fallback anchor=start-1h vol=all filter=all target=0.425 n=5132 total=$10758.11 avg=$2.096 roi=41.93% med=$0.519 win=65.86% hit=65.86%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.50 target=0.425 n=5132 total=$10758.11 avg=$2.096 roi=41.93% med=$0.519 win=65.86% hit=65.86%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.40 target=0.500 n=2149 total=$10718.47 avg=$4.988 roi=99.75% med=$1.494 win=55.79% hit=55.79%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.30 target=0.400 n=2559 total=$10634.55 avg=$4.156 roi=83.11% med=$1.780 win=53.03% hit=53.03%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=<0.40 target=0.500 n=3379 total=$10630.54 avg=$3.146 roi=62.92% med=$1.329 win=51.64% hit=51.64%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=<0.40 target=0.500 n=2807 total=$10624.23 avg=$3.785 roi=75.70% med=$1.329 win=52.87% hit=52.87%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=all target=0.500 n=3227 total=$10459.71 avg=$3.241 roi=64.83% med=$0.618 win=65.63% hit=65.63%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.50 target=0.500 n=3227 total=$10459.71 avg=$3.241 roi=64.83% med=$0.618 win=65.63% hit=65.63%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=<0.40 target=0.475 n=3379 total=$10264.40 avg=$3.038 roi=60.75% med=$1.169 win=54.75% hit=54.75%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=all target=0.500 n=4167 total=$10241.55 avg=$2.458 roi=49.16% med=$0.556 win=63.19% hit=63.19%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=<0.50 target=0.500 n=4167 total=$10241.55 avg=$2.458 roi=49.16% med=$0.556 win=63.19% hit=63.19%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.40 target=0.475 n=2149 total=$10220.92 avg=$4.756 roi=95.12% med=$1.250 win=58.82% hit=58.82%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=<0.40 target=0.475 n=2807 total=$10174.14 avg=$3.625 roi=72.49% med=$1.169 win=56.00% hit=56.00%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=all target=0.500 n=4962 total=$10148.41 avg=$2.045 roi=40.90% med=$0.495 win=62.01% hit=62.01%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=<0.50 target=0.500 n=4962 total=$10148.41 avg=$2.045 roi=40.90% med=$0.495 win=62.01% hit=62.01%
+dog_tp_no_fallback anchor=start-1h vol=all filter=all target=0.400 n=4645 total=$10028.92 avg=$2.159 roi=43.18% med=$0.556 win=66.35% hit=66.35%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.40 target=0.400 n=4645 total=$10028.92 avg=$2.159 roi=43.18% med=$0.556 win=66.35% hit=66.35%
+dog_tp_no_fallback anchor=start-1h vol=all filter=<0.50 target=0.400 n=4645 total=$10028.92 avg=$2.159 roi=43.18% med=$0.556 win=66.35% hit=66.35%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=all target=0.475 n=2945 total=$10018.44 avg=$3.402 roi=68.04% med=$0.588 win=66.38% hit=66.38%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.50 target=0.475 n=2945 total=$10018.44 avg=$3.402 roi=68.04% med=$0.588 win=66.38% hit=66.38%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=all target=0.475 n=4548 total=$9907.08 avg=$2.178 roi=43.57% med=$0.523 win=62.75% hit=62.75%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=<0.50 target=0.475 n=4548 total=$9907.08 avg=$2.178 roi=43.57% med=$0.523 win=62.75% hit=62.75%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=all target=0.475 n=3814 total=$9898.19 avg=$2.595 roi=51.90% med=$0.523 win=64.03% hit=64.03%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=<0.50 target=0.475 n=3814 total=$9898.19 avg=$2.595 roi=51.90% med=$0.523 win=64.03% hit=64.03%
+dog_tp_no_fallback anchor=start-1h vol=10k+ filter=<0.40 target=0.450 n=3379 total=$9577.57 avg=$2.834 roi=56.69% med=$0.921 win=57.35% hit=57.35%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.40 target=0.450 n=2149 total=$9559.79 avg=$4.448 roi=88.97% med=$1.000 win=61.42% hit=61.42%
+dog_tp_no_fallback anchor=start-1h vol=25k+ filter=<0.40 target=0.450 n=2807 total=$9533.59 avg=$3.396 roi=67.93% med=$0.921 win=58.71% hit=58.71%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=all target=0.450 n=2731 total=$9417.86 avg=$3.449 roi=68.97% med=$0.556 win=67.48% hit=67.48%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.50 target=0.450 n=2731 total=$9417.86 avg=$3.449 roi=68.97% med=$0.556 win=67.48% hit=67.48%
+
+TOP ROBUST BY ROI (n>=500 median>=0)
+dog_tp_no_fallback anchor=start-1h vol=150k+ filter=<0.30 target=0.500 n=569 total=$5881.97 avg=$10.337 roi=206.75% med=$3.475 win=50.62% hit=50.62%
+dog_tp_no_fallback anchor=start-1h vol=150k+ filter=<0.30 target=0.475 n=569 total=$5569.33 avg=$9.788 roi=195.76% med=$3.051 win=52.37% hit=52.37%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.40 target=0.500 n=617 total=$5670.63 avg=$9.191 roi=183.81% med=$1.667 win=60.94% hit=60.94%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.40 target=0.500 n=617 total=$5670.63 avg=$9.191 roi=183.81% med=$1.667 win=60.94% hit=60.94%
+dog_tp_no_fallback anchor=start-1h vol=150k+ filter=<0.30 target=0.450 n=569 total=$5203.26 avg=$9.145 roi=182.89% med=$2.627 win=53.60% hit=53.60%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.40 target=0.475 n=617 total=$5381.29 avg=$8.722 roi=174.43% med=$1.419 win=64.18% hit=64.18%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.40 target=0.475 n=617 total=$5381.29 avg=$8.722 roi=174.43% med=$1.419 win=64.18% hit=64.18%
+dog_tp_no_fallback anchor=start-1h vol=150k+ filter=<0.30 target=0.425 n=569 total=$4951.80 avg=$8.703 roi=174.05% med=$2.328 win=57.12% hit=57.12%
+dog_tp_no_fallback anchor=start-1h vol=150k+ filter=<0.30 target=0.400 n=569 total=$4683.58 avg=$8.231 roi=164.62% med=$2.018 win=59.75% hit=59.75%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.40 target=0.450 n=617 total=$5043.65 avg=$8.174 roi=163.49% med=$1.164 win=66.29% hit=66.29%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.40 target=0.450 n=617 total=$5043.65 avg=$8.174 roi=163.49% med=$1.164 win=66.29% hit=66.29%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.30 target=0.425 n=1144 total=$9227.11 avg=$8.066 roi=161.31% med=$2.203 win=52.36% hit=52.36%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.40 target=0.425 n=617 total=$4764.52 avg=$7.722 roi=154.44% med=$0.986 win=69.85% hit=69.85%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.40 target=0.425 n=617 total=$4764.52 avg=$7.722 roi=154.44% med=$0.986 win=69.85% hit=69.85%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=<0.30 target=0.400 n=1144 total=$8639.33 avg=$7.552 roi=151.04% med=$1.838 win=54.46% hit=54.46%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=all target=0.400 n=617 total=$4493.00 avg=$7.282 roi=145.64% med=$0.634 win=72.77% hit=72.77%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.40 target=0.400 n=617 total=$4493.00 avg=$7.282 roi=145.64% med=$0.634 win=72.77% hit=72.77%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.50 target=0.400 n=617 total=$4493.00 avg=$7.282 roi=145.64% med=$0.634 win=72.77% hit=72.77%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=all target=0.400 n=617 total=$4493.00 avg=$7.282 roi=145.64% med=$0.634 win=72.77% hit=72.77%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.40 target=0.400 n=617 total=$4493.00 avg=$7.282 roi=145.64% med=$0.634 win=72.77% hit=72.77%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.50 target=0.400 n=617 total=$4493.00 avg=$7.282 roi=145.64% med=$0.634 win=72.77% hit=72.77%
+dog_tp_no_fallback anchor=start-1h vol=100k+ filter=<0.30 target=0.475 n=789 total=$5656.23 avg=$7.169 roi=143.38% med=$3.051 win=50.44% hit=50.44%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=all target=0.425 n=679 total=$4765.68 avg=$7.019 roi=140.37% med=$0.667 win=72.31% hit=72.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.50 target=0.425 n=679 total=$4765.68 avg=$7.019 roi=140.37% med=$0.667 win=72.31% hit=72.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=all target=0.425 n=679 total=$4765.68 avg=$7.019 roi=140.37% med=$0.667 win=72.31% hit=72.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.50 target=0.425 n=679 total=$4765.68 avg=$7.019 roi=140.37% med=$0.667 win=72.31% hit=72.31%
+dog_tp_no_fallback anchor=start-1h vol=50-100k filter=<0.40 target=0.475 n=672 total=$4514.44 avg=$6.718 roi=134.36% med=$1.013 win=52.08% hit=52.08%
+dog_tp_no_fallback anchor=start-1h vol=100k+ filter=<0.30 target=0.450 n=789 total=$5280.42 avg=$6.693 roi=133.85% med=$2.627 win=52.09% hit=52.09%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=all target=0.475 n=833 total=$5385.64 avg=$6.465 roi=129.31% med=$0.864 win=71.31% hit=71.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.50 target=0.475 n=833 total=$5385.64 avg=$6.465 roi=129.31% med=$0.864 win=71.31% hit=71.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=all target=0.475 n=833 total=$5385.64 avg=$6.465 roi=129.31% med=$0.864 win=71.31% hit=71.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.50 target=0.475 n=833 total=$5385.64 avg=$6.465 roi=129.31% med=$0.864 win=71.31% hit=71.31%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=all target=0.450 n=782 total=$5037.25 avg=$6.442 roi=128.83% med=$0.696 win=72.12% hit=72.12%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.50 target=0.450 n=782 total=$5037.25 avg=$6.442 roi=128.83% med=$0.696 win=72.12% hit=72.12%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=all target=0.450 n=782 total=$5037.25 avg=$6.442 roi=128.83% med=$0.696 win=72.12% hit=72.12%
+dog_tp_no_fallback anchor=start-1h vol=250k+band filter=<0.50 target=0.450 n=782 total=$5037.25 avg=$6.442 roi=128.83% med=$0.696 win=72.12% hit=72.12%
+dog_tp_no_fallback anchor=start-1h vol=100k+ filter=<0.30 target=0.425 n=789 total=$5021.21 avg=$6.364 roi=127.28% med=$2.328 win=55.26% hit=55.26%
+dog_tp_no_fallback anchor=start-1h vol=50-100k filter=<0.40 target=0.450 n=672 total=$4251.94 avg=$6.327 roi=126.55% med=$0.844 win=54.76% hit=54.76%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=all target=0.500 n=916 total=$5666.95 avg=$6.187 roi=123.73% med=$0.747 win=70.20% hit=70.20%
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=<0.50 target=0.500 n=916 total=$5666.95 avg=$6.187 roi=123.73% med=$0.747 win=70.20% hit=70.20%
+
+FOCUS dog start-1h target .50
+dog_tp_no_fallback anchor=start-1h vol=250k+ filter=all target=0.500 n=916 total=$5666.95 avg=$6.187 roi=123.73% med=$0.747 win=70.20% hit=70.20%
+dog_tp_no_fallback anchor=start-1h vol=50-100k filter=all target=0.500 n=995 total=$4550.81 avg=$4.574 roi=91.47% med=$0.376 win=59.10% hit=59.10%
+dog_tp_no_fallback anchor=start-1h vol=50k+ filter=all target=0.500 n=3227 total=$10459.71 avg=$3.241 roi=64.83% med=$0.618 win=65.63% hit=65.63%
+dog_tp_no_fallback anchor=start-1h vol=100k+ filter=all target=0.500 n=2232 total=$5908.90 avg=$2.647 roi=52.95% med=$0.747 win=68.55% hit=68.55%
+dog_tp_no_fallback anchor=start-1h vol=all filter=all target=0.500 n=6834 total=$12346.73 avg=$1.807 roi=36.13% med=$0.618 win=64.22% hit=64.22%
+dog_tp_no_fallback anchor=start-1h vol=100-250k filter=all target=0.500 n=1316 total=$241.94 avg=$0.184 roi=3.68% med=$0.747 win=67.40% hit=67.40%
+
+TEMPORAL CHECK dog start-1h vol>=50k target .50
+oldest_half n=1613 total=$10249.67 avg=$6.354 roi=127.09% med=$0.556 hit=64.35%
+newest_half n=1614 total=$210.04 avg=$0.130 roi=2.60% med=$0.747 hit=66.91%
+q1 n=806 total=$9921.94 avg=$12.310 roi=246.20% med=$0.376 hit=58.56%
+q2 n=806 total=$326.40 avg=$0.405 roi=8.10% med=$0.682 hit=70.10%
+q3 n=806 total=$122.63 avg=$0.152 roi=3.04% med=$0.618 hit=67.37%
+q4 n=809 total=$88.74 avg=$0.110 roi=2.19% med=$0.747 hit=66.50%
+
+SLIPPAGE/HAIRCUT STRESS dog start-1h vol>=50k target .50
+entry_slip=0.000 exit_haircut=0.000 n=3227 avg=$3.241 roi=64.83% med=$0.618 hit=65.63%
+entry_slip=0.000 exit_haircut=0.010 n=3122 avg=$3.197 roi=63.94% med=$0.600 hit=64.80%
+entry_slip=0.000 exit_haircut=0.020 n=3022 avg=$3.145 roi=62.89% med=$0.517 hit=63.90%
+entry_slip=0.010 exit_haircut=0.000 n=3122 avg=$0.103 roi=2.06% med=$0.587 hit=64.80%
+entry_slip=0.010 exit_haircut=0.010 n=3022 avg=$0.016 roi=0.31% med=$0.506 hit=63.90%
+entry_slip=0.020 exit_haircut=0.000 n=3022 avg=$-0.146 roi=-2.92% med=$0.495 hit=63.90%
+entry_slip=0.020 exit_haircut=0.020 n=2837 avg=$-0.332 roi=-6.64% med=$0.393 hit=62.04%
+entry_slip=0.030 exit_haircut=0.000 n=2920 avg=$-0.337 roi=-6.73% med=$0.435 hit=62.91%
+entry_slip=0.030 exit_haircut=0.020 n=2731 avg=$-0.516 roi=-10.31% med=$0.333 hit=61.11%
+entry_slip=0.050 exit_haircut=0.000 n=2731 avg=$-0.656 roi=-13.13% med=$0.319 hit=61.11%
+entry_slip=0.050 exit_haircut=0.020 n=2467 avg=$-0.838 roi=-16.76% med=$0.275 hit=58.41%

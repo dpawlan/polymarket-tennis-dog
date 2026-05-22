@@ -1,0 +1,187 @@
+DATASET rows 7135
+
+DIRECT FAVORITE HOLD - top by total profit, n>=25
+vol=10-50k price=0.50-0.55 n=1390 total_profit=$57.86 avg_profit=$0.04 roi=0.83% win_rate=49.14%
+vol=<10k price=0.75-0.80 n=47 total_profit=$19.20 avg_profit=$0.41 roi=8.17% win_rate=82.98%
+vol=10-50k price=0.80-0.90 n=48 total_profit=$15.48 avg_profit=$0.32 roi=6.45% win_rate=89.58%
+vol=10-50k price=0.75-0.80 n=41 total_profit=$10.32 avg_profit=$0.25 roi=5.04% win_rate=78.05%
+vol=<10k price=0.80-0.90 n=80 total_profit=$8.35 avg_profit=$0.10 roi=2.09% win_rate=85.00%
+vol=<10k price=0.70-0.75 n=75 total_profit=$7.19 avg_profit=$0.10 roi=1.92% win_rate=72.00%
+vol=10-50k price=0.70-0.75 n=68 total_profit=$4.51 avg_profit=$0.07 roi=1.33% win_rate=72.06%
+vol=10-50k price=0.55-0.60 n=65 total_profit=$4.45 avg_profit=$0.07 roi=1.37% win_rate=56.92%
+vol=all price=0.75-0.80 n=223 total_profit=$4.18 avg_profit=$0.02 roi=0.38% win_rate=75.34%
+vol=<10k price=0.65-0.70 n=74 total_profit=$2.32 avg_profit=$0.03 roi=0.63% win_rate=67.57%
+vol=100k+ price=0.75-0.80 n=103 total_profit=$1.78 avg_profit=$0.02 roi=0.35% win_rate=75.73%
+vol=10-50k price=0.90-1.00 n=31 total_profit=$-3.99 avg_profit=$-0.13 roi=-2.57% win_rate=90.32%
+vol=50k+ price=0.90-1.00 n=54 total_profit=$-4.97 avg_profit=$-0.09 roi=-1.84% win_rate=90.74%
+vol=100k+ price=0.90-1.00 n=47 total_profit=$-7.76 avg_profit=$-0.17 roi=-3.30% win_rate=89.36%
+vol=10k+ price=0.90-1.00 n=85 total_profit=$-8.96 avg_profit=$-0.11 roi=-2.11% win_rate=90.59%
+vol=all price=0.90-1.00 n=108 total_profit=$-10.05 avg_profit=$-0.09 roi=-1.86% win_rate=90.74%
+vol=10-50k price=0.60-0.65 n=86 total_profit=$-12.09 avg_profit=$-0.14 roi=-2.81% win_rate=59.30%
+vol=10k+ price=0.75-0.80 n=176 total_profit=$-15.01 avg_profit=$-0.09 roi=-1.71% win_rate=73.30%
+vol=50-100k price=0.65-0.70 n=59 total_profit=$-18.84 avg_profit=$-0.32 roi=-6.39% win_rate=62.71%
+vol=50-100k price=0.80-0.90 n=36 total_profit=$-19.83 avg_profit=$-0.55 roi=-11.02% win_rate=72.22%
+vol=50k+ price=0.75-0.80 n=135 total_profit=$-25.33 avg_profit=$-0.19 roi=-3.75% win_rate=71.85%
+vol=50-100k price=0.75-0.80 n=32 total_profit=$-27.12 avg_profit=$-0.85 roi=-16.95% win_rate=59.38%
+vol=100k+ price=0.55-0.60 n=178 total_profit=$-28.94 avg_profit=$-0.16 roi=-3.25% win_rate=55.06%
+vol=50-100k price=0.55-0.60 n=55 total_profit=$-29.81 avg_profit=$-0.54 roi=-10.84% win_rate=49.09%
+vol=50-100k price=0.70-0.75 n=57 total_profit=$-31.83 avg_profit=$-0.56 roi=-11.17% win_rate=63.16%
+
+DIRECT FAVORITE HOLD - top by ROI, n>=100
+vol=10-50k price=0.50-0.55 n=1390 total_profit=$57.86 avg_profit=$0.04 roi=0.83% win_rate=49.14%
+vol=all price=0.75-0.80 n=223 total_profit=$4.18 avg_profit=$0.02 roi=0.38% win_rate=75.34%
+vol=100k+ price=0.75-0.80 n=103 total_profit=$1.78 avg_profit=$0.02 roi=0.35% win_rate=75.73%
+vol=<10k price=0.50-0.55 n=1546 total_profit=$-95.35 avg_profit=$-0.06 roi=-1.23% win_rate=46.96%
+vol=100k+ price=0.50-0.55 n=1327 total_profit=$-82.53 avg_profit=$-0.06 roi=-1.24% win_rate=49.13%
+vol=all price=0.50-0.55 n=4977 total_profit=$-423.67 avg_profit=$-0.09 roi=-1.70% win_rate=47.74%
+vol=10k+ price=0.75-0.80 n=176 total_profit=$-15.01 avg_profit=$-0.09 roi=-1.71% win_rate=73.30%
+vol=all price=0.90-1.00 n=108 total_profit=$-10.05 avg_profit=$-0.09 roi=-1.86% win_rate=90.74%
+vol=10k+ price=0.50-0.55 n=3431 total_profit=$-328.32 avg_profit=$-0.10 roi=-1.91% win_rate=48.09%
+vol=100k+ price=0.55-0.60 n=178 total_profit=$-28.94 avg_profit=$-0.16 roi=-3.25% win_rate=55.06%
+vol=10k+ price=0.55-0.60 n=298 total_profit=$-54.31 avg_profit=$-0.18 roi=-3.64% win_rate=54.36%
+vol=50k+ price=0.75-0.80 n=135 total_profit=$-25.33 avg_profit=$-0.19 roi=-3.75% win_rate=71.85%
+vol=50k+ price=0.50-0.55 n=2041 total_profit=$-386.18 avg_profit=$-0.19 roi=-3.78% win_rate=47.38%
+vol=all price=0.80-0.90 n=248 total_profit=$-59.49 avg_profit=$-0.24 roi=-4.80% win_rate=79.03%
+vol=50k+ price=0.55-0.60 n=233 total_profit=$-58.76 avg_profit=$-0.25 roi=-5.04% win_rate=53.65%
+vol=10k+ price=0.80-0.90 n=168 total_profit=$-67.84 avg_profit=$-0.40 roi=-8.08% win_rate=76.19%
+vol=all price=0.70-0.75 n=350 total_profit=$-143.89 avg_profit=$-0.41 roi=-8.22% win_rate=65.71%
+vol=50-100k price=0.50-0.55 n=714 total_profit=$-303.65 avg_profit=$-0.43 roi=-8.51% win_rate=44.12%
+vol=all price=0.55-0.60 n=389 total_profit=$-199.34 avg_profit=$-0.51 roi=-10.25% win_rate=50.64%
+vol=10k+ price=0.70-0.75 n=275 total_profit=$-151.08 avg_profit=$-0.55 roi=-10.99% win_rate=64.00%
+vol=10k+ price=0.60-0.65 n=331 total_profit=$-190.64 avg_profit=$-0.58 roi=-11.52% win_rate=54.38%
+vol=all price=0.65-0.70 n=398 total_profit=$-250.23 avg_profit=$-0.63 roi=-12.57% win_rate=57.79%
+vol=50k+ price=0.65-0.70 n=244 total_profit=$-158.14 avg_profit=$-0.65 roi=-12.96% win_rate=57.38%
+vol=all price=0.60-0.65 n=442 total_profit=$-292.92 avg_profit=$-0.66 roi=-13.25% win_rate=53.17%
+vol=50k+ price=0.80-0.90 n=120 total_profit=$-83.33 avg_profit=$-0.69 roi=-13.89% win_rate=70.83%
+
+DIRECT DOG HOLD - top by total profit, n>=25
+vol=all price=0.00-0.10 n=85 total_profit=$1,069.79 avg_profit=$12.59 roi=251.71% win_rate=8.24%
+vol=10k+ price=0.30-0.35 n=304 total_profit=$537.80 avg_profit=$1.77 roi=35.38% win_rate=43.09%
+vol=all price=0.30-0.35 n=370 total_profit=$525.12 avg_profit=$1.42 roi=28.38% win_rate=40.81%
+vol=50k+ price=0.10-0.20 n=124 total_profit=$484.99 avg_profit=$3.91 roi=78.22% win_rate=25.81%
+vol=all price=0.35-0.40 n=439 total_profit=$469.29 avg_profit=$1.07 roi=21.38% win_rate=44.19%
+vol=10k+ price=0.10-0.20 n=175 total_profit=$433.46 avg_profit=$2.48 roi=49.54% win_rate=21.71%
+vol=all price=0.45-0.50 n=1608 total_profit=$410.62 avg_profit=$0.26 roi=5.11% win_rate=49.50%
+vol=50k+ price=0.30-0.35 n=225 total_profit=$384.51 avg_profit=$1.71 roi=34.18% win_rate=42.67%
+vol=100k+ price=0.10-0.20 n=88 total_profit=$381.43 avg_profit=$4.33 roi=86.69% win_rate=27.27%
+vol=all price=0.10-0.20 n=256 total_profit=$375.87 avg_profit=$1.47 roi=29.36% win_rate=18.75%
+vol=10k+ price=0.25-0.30 n=306 total_profit=$364.08 avg_profit=$1.19 roi=23.80% win_rate=31.37%
+vol=10k+ price=0.35-0.40 n=330 total_profit=$356.50 avg_profit=$1.08 roi=21.61% win_rate=44.55%
+vol=all price=0.40-0.45 n=393 total_profit=$345.65 avg_profit=$0.88 roi=17.59% win_rate=48.85%
+vol=50k+ price=0.25-0.30 n=230 total_profit=$334.88 avg_profit=$1.46 roi=29.12% win_rate=33.04%
+vol=all price=0.25-0.30 n=388 total_profit=$321.70 avg_profit=$0.83 roi=16.58% win_rate=29.64%
+vol=100k+ price=0.30-0.35 n=168 total_profit=$310.95 avg_profit=$1.85 roi=37.02% win_rate=43.45%
+vol=50k+ price=0.35-0.40 n=249 total_profit=$310.81 avg_profit=$1.25 roi=24.96% win_rate=45.78%
+vol=<10k price=0.40-0.45 n=99 total_profit=$261.81 avg_profit=$2.64 roi=52.89% win_rate=63.64%
+vol=100k+ price=0.25-0.30 n=169 total_profit=$258.04 avg_profit=$1.53 roi=30.54% win_rate=34.32%
+vol=100k+ price=0.35-0.40 n=197 total_profit=$238.41 avg_profit=$1.21 roi=24.20% win_rate=45.18%
+vol=10k+ price=0.45-0.50 n=1191 total_profit=$211.78 avg_profit=$0.18 roi=3.56% win_rate=48.70%
+vol=<10k price=0.45-0.50 n=417 total_profit=$198.84 avg_profit=$0.48 roi=9.54% win_rate=51.80%
+vol=50-100k price=0.45-0.50 n=257 total_profit=$196.10 avg_profit=$0.76 roi=15.26% win_rate=54.09%
+vol=50k+ price=0.45-0.50 n=778 total_profit=$185.64 avg_profit=$0.24 roi=4.77% win_rate=49.36%
+vol=10-50k price=0.30-0.35 n=79 total_profit=$153.29 avg_profit=$1.94 roi=38.81% win_rate=44.30%
+
+DIRECT DOG HOLD - top by ROI, n>=100
+vol=50k+ price=0.10-0.20 n=124 total_profit=$484.99 avg_profit=$3.91 roi=78.22% win_rate=25.81%
+vol=10k+ price=0.10-0.20 n=175 total_profit=$433.46 avg_profit=$2.48 roi=49.54% win_rate=21.71%
+vol=100k+ price=0.30-0.35 n=168 total_profit=$310.95 avg_profit=$1.85 roi=37.02% win_rate=43.45%
+vol=10k+ price=0.30-0.35 n=304 total_profit=$537.80 avg_profit=$1.77 roi=35.38% win_rate=43.09%
+vol=50k+ price=0.30-0.35 n=225 total_profit=$384.51 avg_profit=$1.71 roi=34.18% win_rate=42.67%
+vol=100k+ price=0.25-0.30 n=169 total_profit=$258.04 avg_profit=$1.53 roi=30.54% win_rate=34.32%
+vol=all price=0.10-0.20 n=256 total_profit=$375.87 avg_profit=$1.47 roi=29.36% win_rate=18.75%
+vol=50k+ price=0.25-0.30 n=230 total_profit=$334.88 avg_profit=$1.46 roi=29.12% win_rate=33.04%
+vol=all price=0.30-0.35 n=370 total_profit=$525.12 avg_profit=$1.42 roi=28.38% win_rate=40.81%
+vol=50k+ price=0.35-0.40 n=249 total_profit=$310.81 avg_profit=$1.25 roi=24.96% win_rate=45.78%
+vol=100k+ price=0.35-0.40 n=197 total_profit=$238.41 avg_profit=$1.21 roi=24.20% win_rate=45.18%
+vol=10k+ price=0.25-0.30 n=306 total_profit=$364.08 avg_profit=$1.19 roi=23.80% win_rate=31.37%
+vol=10k+ price=0.35-0.40 n=330 total_profit=$356.50 avg_profit=$1.08 roi=21.61% win_rate=44.55%
+vol=all price=0.35-0.40 n=439 total_profit=$469.29 avg_profit=$1.07 roi=21.38% win_rate=44.19%
+vol=<10k price=0.35-0.40 n=109 total_profit=$112.79 avg_profit=$1.03 roi=20.70% win_rate=43.12%
+vol=all price=0.40-0.45 n=393 total_profit=$345.65 avg_profit=$0.88 roi=17.59% win_rate=48.85%
+vol=all price=0.25-0.30 n=388 total_profit=$321.70 avg_profit=$0.83 roi=16.58% win_rate=29.64%
+vol=50k+ price=0.20-0.25 n=106 total_profit=$84.94 avg_profit=$0.80 roi=16.03% win_rate=24.53%
+vol=50-100k price=0.45-0.50 n=257 total_profit=$196.10 avg_profit=$0.76 roi=15.26% win_rate=54.09%
+vol=<10k price=0.45-0.50 n=417 total_profit=$198.84 avg_profit=$0.48 roi=9.54% win_rate=51.80%
+vol=50k+ price=0.40-0.45 n=228 total_profit=$85.07 avg_profit=$0.37 roi=7.46% win_rate=44.74%
+vol=100k+ price=0.40-0.45 n=173 total_profit=$54.49 avg_profit=$0.31 roi=6.30% win_rate=44.51%
+vol=10k+ price=0.40-0.45 n=294 total_profit=$83.84 avg_profit=$0.29 roi=5.70% win_rate=43.88%
+vol=all price=0.45-0.50 n=1608 total_profit=$410.62 avg_profit=$0.26 roi=5.11% win_rate=49.50%
+vol=50k+ price=0.45-0.50 n=778 total_profit=$185.64 avg_profit=$0.24 roi=4.77% win_rate=49.36%
+
+SPLIT EXIT - top by total profit, n>=50
+fav_range=0.50-0.80 vol=50k+ dog_target=0.65 n=3105 total_profit=$486.05 avg_profit=$0.16 roi=3.13% exit_rate=69.79%
+fav_range=0.55-0.75 vol=all dog_target=0.60 n=1579 total_profit=$473.50 avg_profit=$0.30 roi=6.00% exit_rate=65.67%
+fav_range=0.55-0.75 vol=all dog_target=0.65 n=1579 total_profit=$455.25 avg_profit=$0.29 roi=5.77% exit_rate=59.97%
+fav_range=0.50-0.80 vol=50k+ dog_target=0.60 n=3105 total_profit=$454.30 avg_profit=$0.15 roi=2.93% exit_rate=75.75%
+fav_range=0.55-0.75 vol=all dog_target=0.75 n=1579 total_profit=$443.75 avg_profit=$0.28 roi=5.62% exit_rate=51.11%
+fav_range=0.50-0.80 vol=100k+ dog_target=0.65 n=2129 total_profit=$420.92 avg_profit=$0.20 roi=3.95% exit_rate=71.30%
+fav_range=0.55-0.75 vol=all dog_target=0.70 n=1579 total_profit=$411.50 avg_profit=$0.26 roi=5.21% exit_rate=54.40%
+fav_range=0.50-0.80 vol=100k+ dog_target=0.75 n=2129 total_profit=$407.42 avg_profit=$0.19 roi=3.83% exit_rate=61.06%
+fav_range=0.55-0.75 vol=all dog_target=0.55 n=1579 total_profit=$407.25 avg_profit=$0.26 roi=5.16% exit_rate=70.23%
+fav_range=0.55-0.70 vol=all dog_target=0.75 n=1229 total_profit=$402.30 avg_profit=$0.33 roi=6.55% exit_rate=55.00%
+fav_range=0.50-0.80 vol=10k+ dog_target=0.65 n=4835 total_profit=$399.67 avg_profit=$0.08 roi=1.65% exit_rate=68.67%
+fav_range=0.50-0.80 vol=50k+ dog_target=0.70 n=3105 total_profit=$397.80 avg_profit=$0.13 roi=2.56% exit_rate=63.51%
+fav_range=0.50-0.80 vol=100k+ dog_target=0.70 n=2129 total_profit=$397.42 avg_profit=$0.19 roi=3.73% exit_rate=65.52%
+fav_range=0.60-0.75 vol=all dog_target=0.60 n=1190 total_profit=$388.52 avg_profit=$0.33 roi=6.53% exit_rate=62.77%
+fav_range=0.50-0.80 vol=100k+ dog_target=0.60 n=2129 total_profit=$387.92 avg_profit=$0.18 roi=3.64% exit_rate=77.08%
+fav_range=0.55-0.70 vol=all dog_target=0.65 n=1229 total_profit=$386.80 avg_profit=$0.31 roi=6.29% exit_rate=63.95%
+fav_range=0.55-0.75 vol=10k+ dog_target=0.60 n=1228 total_profit=$384.45 avg_profit=$0.31 roi=6.26% exit_rate=65.47%
+fav_range=0.50-0.80 vol=50k+ dog_target=0.75 n=3105 total_profit=$383.30 avg_profit=$0.12 roi=2.47% exit_rate=58.87%
+fav_range=0.50-0.80 vol=all dog_target=0.50 n=6779 total_profit=$381.17 avg_profit=$0.06 roi=1.12% exit_rate=92.31%
+fav_range=0.55-0.75 vol=10k+ dog_target=0.65 n=1228 total_profit=$380.20 avg_profit=$0.31 roi=6.19% exit_rate=60.02%
+fav_range=0.50-0.80 vol=10k+ dog_target=0.60 n=4835 total_profit=$378.17 avg_profit=$0.08 roi=1.56% exit_rate=74.71%
+fav_range=0.55-0.70 vol=all dog_target=0.70 n=1229 total_profit=$376.30 avg_profit=$0.31 roi=6.12% exit_rate=58.50%
+fav_range=0.55-0.70 vol=all dog_target=0.60 n=1229 total_profit=$376.30 avg_profit=$0.31 roi=6.12% exit_rate=69.41%
+fav_range=0.55-0.75 vol=10k+ dog_target=0.75 n=1228 total_profit=$371.20 avg_profit=$0.30 roi=6.05% exit_rate=51.22%
+fav_range=0.60-0.75 vol=all dog_target=0.65 n=1190 total_profit=$370.77 avg_profit=$0.31 roi=6.23% exit_rate=57.23%
+fav_range=0.55-0.75 vol=all dog_target=0.50 n=1579 total_profit=$362.50 avg_profit=$0.23 roi=4.59% exit_rate=77.71%
+fav_range=0.55-0.75 vol=10k+ dog_target=0.70 n=1228 total_profit=$359.45 avg_profit=$0.29 roi=5.85% exit_rate=54.72%
+fav_range=0.60-0.75 vol=all dog_target=0.55 n=1190 total_profit=$356.27 avg_profit=$0.30 roi=5.99% exit_rate=67.65%
+fav_range=0.60-0.75 vol=10k+ dog_target=0.60 n=930 total_profit=$339.57 avg_profit=$0.37 roi=7.30% exit_rate=63.66%
+fav_range=0.60-0.75 vol=10k+ dog_target=0.65 n=930 total_profit=$338.32 avg_profit=$0.36 roi=7.28% exit_rate=58.39%
+fav_range=0.60-0.75 vol=all dog_target=0.75 n=1190 total_profit=$336.27 avg_profit=$0.28 roi=5.65% exit_rate=48.15%
+fav_range=0.60-0.75 vol=all dog_target=0.70 n=1190 total_profit=$324.02 avg_profit=$0.27 roi=5.45% exit_rate=51.60%
+fav_range=0.55-0.70 vol=10k+ dog_target=0.75 n=953 total_profit=$320.55 avg_profit=$0.34 roi=6.73% exit_rate=54.67%
+fav_range=0.60-0.75 vol=all dog_target=0.50 n=1190 total_profit=$320.02 avg_profit=$0.27 roi=5.38% exit_rate=74.96%
+fav_range=0.60-0.75 vol=10k+ dog_target=0.75 n=930 total_profit=$317.32 avg_profit=$0.34 roi=6.82% exit_rate=49.35%
+
+SPLIT EXIT - top by ROI, n>=200
+fav_range=0.65-0.75 vol=100k+ dog_target=0.60 n=335 total_profit=$190.35 avg_profit=$0.57 roi=11.36% exit_rate=65.97%
+fav_range=0.65-0.75 vol=100k+ dog_target=0.75 n=335 total_profit=$189.85 avg_profit=$0.57 roi=11.33% exit_rate=51.94%
+fav_range=0.65-0.70 vol=10k+ dog_target=0.75 n=324 total_profit=$182.97 avg_profit=$0.56 roi=11.29% exit_rate=53.40%
+fav_range=0.60-0.70 vol=100k+ dog_target=0.70 n=371 total_profit=$207.90 avg_profit=$0.56 roi=11.21% exit_rate=62.53%
+fav_range=0.65-0.70 vol=10k+ dog_target=0.65 n=324 total_profit=$180.72 avg_profit=$0.56 roi=11.16% exit_rate=62.35%
+fav_range=0.60-0.70 vol=100k+ dog_target=0.75 n=371 total_profit=$205.90 avg_profit=$0.55 roi=11.10% exit_rate=58.22%
+fav_range=0.65-0.70 vol=10k+ dog_target=0.60 n=324 total_profit=$177.22 avg_profit=$0.55 roi=10.94% exit_rate=68.21%
+fav_range=0.65-0.70 vol=10k+ dog_target=0.70 n=324 total_profit=$174.72 avg_profit=$0.54 roi=10.79% exit_rate=56.48%
+fav_range=0.65-0.70 vol=50k+ dog_target=0.75 n=244 total_profit=$129.83 avg_profit=$0.53 roi=10.64% exit_rate=52.87%
+fav_range=0.65-0.75 vol=100k+ dog_target=0.70 n=335 total_profit=$177.85 avg_profit=$0.53 roi=10.62% exit_rate=54.63%
+fav_range=0.60-0.70 vol=100k+ dog_target=0.65 n=371 total_profit=$196.15 avg_profit=$0.53 roi=10.57% exit_rate=66.58%
+fav_range=0.65-0.70 vol=50k+ dog_target=0.60 n=244 total_profit=$128.08 avg_profit=$0.52 roi=10.50% exit_rate=67.21%
+fav_range=0.65-0.70 vol=50k+ dog_target=0.65 n=244 total_profit=$127.08 avg_profit=$0.52 roi=10.42% exit_rate=60.66%
+fav_range=0.65-0.75 vol=100k+ dog_target=0.65 n=335 total_profit=$174.35 avg_profit=$0.52 roi=10.41% exit_rate=58.51%
+fav_range=0.65-0.70 vol=50k+ dog_target=0.70 n=244 total_profit=$125.58 avg_profit=$0.51 roi=10.29% exit_rate=56.15%
+fav_range=0.60-0.75 vol=100k+ dog_target=0.75 n=521 total_profit=$265.47 avg_profit=$0.51 roi=10.19% exit_rate=54.51%
+fav_range=0.60-0.75 vol=100k+ dog_target=0.70 n=521 total_profit=$264.48 avg_profit=$0.51 roi=10.15% exit_rate=58.35%
+fav_range=0.65-0.75 vol=100k+ dog_target=0.55 n=335 total_profit=$168.10 avg_profit=$0.50 roi=10.04% exit_rate=69.55%
+fav_range=0.65-0.70 vol=all dog_target=0.60 n=398 total_profit=$199.52 avg_profit=$0.50 roi=10.03% exit_rate=67.59%
+fav_range=0.60-0.75 vol=100k+ dog_target=0.65 n=521 total_profit=$257.47 avg_profit=$0.49 roi=9.88% exit_rate=62.57%
+fav_range=0.65-0.70 vol=all dog_target=0.65 n=398 total_profit=$192.27 avg_profit=$0.48 roi=9.66% exit_rate=61.06%
+fav_range=0.60-0.75 vol=100k+ dog_target=0.60 n=521 total_profit=$249.97 avg_profit=$0.48 roi=9.60% exit_rate=67.95%
+fav_range=0.60-0.70 vol=100k+ dog_target=0.60 n=371 total_profit=$175.40 avg_profit=$0.47 roi=9.46% exit_rate=71.16%
+fav_range=0.65-0.75 vol=50k+ dog_target=0.60 n=451 total_profit=$210.15 avg_profit=$0.47 roi=9.32% exit_rate=62.53%
+fav_range=0.65-0.70 vol=all dog_target=0.75 n=398 total_profit=$185.02 avg_profit=$0.46 roi=9.30% exit_rate=51.76%
+fav_range=0.65-0.70 vol=10k+ dog_target=0.55 n=324 total_profit=$149.72 avg_profit=$0.46 roi=9.24% exit_rate=71.60%
+fav_range=0.60-0.70 vol=50k+ dog_target=0.65 n=489 total_profit=$221.75 avg_profit=$0.45 roi=9.07% exit_rate=64.01%
+fav_range=0.65-0.70 vol=all dog_target=0.70 n=398 total_profit=$179.02 avg_profit=$0.45 roi=9.00% exit_rate=55.03%
+fav_range=0.65-0.75 vol=10k+ dog_target=0.60 n=599 total_profit=$267.88 avg_profit=$0.45 roi=8.94% exit_rate=61.94%
+fav_range=0.65-0.70 vol=50k+ dog_target=0.55 n=244 total_profit=$109.08 avg_profit=$0.45 roi=8.94% exit_rate=70.49%
+fav_range=0.60-0.70 vol=50k+ dog_target=0.75 n=489 total_profit=$215.75 avg_profit=$0.44 roi=8.82% exit_rate=55.01%
+fav_range=0.60-0.70 vol=50k+ dog_target=0.70 n=489 total_profit=$215.00 avg_profit=$0.44 roi=8.79% exit_rate=58.90%
+fav_range=0.65-0.70 vol=all dog_target=0.55 n=398 total_profit=$171.02 avg_profit=$0.43 roi=8.59% exit_rate=71.36%
+fav_range=0.65-0.75 vol=50k+ dog_target=0.65 n=451 total_profit=$193.15 avg_profit=$0.43 roi=8.57% exit_rate=55.88%
+fav_range=0.65-0.75 vol=50k+ dog_target=0.75 n=451 total_profit=$192.90 avg_profit=$0.43 roi=8.55% exit_rate=48.12%
+
+OBSERVATIONS
+Direct favorite hold strongest buckets are narrow and lower-opportunity; split exit dominates on total dollar opportunity in this sweep.
+Direct dog hold has positive pockets but is more volatile and sensitive to low price bins.

@@ -1,0 +1,262 @@
+Strategy optimizer results; min_n=100
+configs=7326
+
+Top total profit, all families
+dog_take_profit anchor=start-1h vol=all fav=all dog=all target=0.50 n=6836 total=$12,345.87 avg=$1.806 roi=36.12% win=64.20% median=$0.618 exit=64.23%
+dog_take_profit anchor=start-1h vol=all fav=all dog=0.00-0.10 target=0.50 n=354 total=$12,309.06 avg=$34.771 roi=695.43% win=25.71% median=$-5.000 exit=25.71%
+dog_take_profit anchor=start-1h vol=all fav=all dog=0.00-0.10 target=0.45 n=354 total=$11,250.83 avg=$31.782 roi=635.64% win=28.25% median=$-5.000 exit=28.25%
+dog_take_profit anchor=start-1h vol=all fav=all dog=all target=0.45 n=6836 total=$11,210.17 avg=$1.640 roi=32.80% win=55.92% median=$0.233 exit=71.28%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=245 total=$11,122.17 avg=$45.397 roi=907.93% win=20.00% median=$-5.000 exit=20.00%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=all target=0.50 n=3228 total=$10,458.94 avg=$3.240 roi=64.80% win=65.61% median=$0.618 exit=65.64%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=0.00-0.10 target=0.50 n=130 total=$10,333.47 avg=$79.488 roi=1589.76% win=20.00% median=$-5.000 exit=20.00%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=all target=0.50 n=4963 total=$10,147.65 avg=$2.045 roi=40.89% win=62.00% median=$0.495 exit=62.02%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=245 total=$10,063.87 avg=$41.077 roi=821.54% win=21.63% median=$-5.000 exit=21.63%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=all target=0.45 n=3228 total=$9,292.02 avg=$2.879 roi=57.57% win=57.09% median=$0.233 exit=72.49%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=0.00-0.10 target=0.45 n=130 total=$9,258.80 avg=$71.222 roi=1424.43% win=20.77% median=$-5.000 exit=20.77%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=all target=0.45 n=4963 total=$9,195.49 avg=$1.853 roi=37.06% win=54.28% median=$0.172 exit=69.27%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=all target=0.50 n=2232 total=$5,908.90 avg=$2.647 roi=52.95% win=68.55% median=$0.747 exit=68.55%
+dog_take_profit anchor=start-1h vol=250k+ fav=all dog=all target=0.50 n=916 total=$5,666.95 avg=$6.187 roi=123.73% win=70.20% median=$0.747 exit=70.20%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=all target=0.45 n=2232 total=$5,172.40 avg=$2.317 roi=46.35% win=60.26% median=$0.294 exit=75.00%
+dog_take_profit anchor=start-1h vol=250k+ fav=all dog=all target=0.45 n=916 total=$5,002.52 avg=$5.461 roi=109.23% win=61.57% median=$0.422 exit=76.20%
+dog_take_profit anchor=start-1h vol=50k-100k fav=all dog=all target=0.50 n=996 total=$4,550.05 avg=$4.568 roi=91.37% win=59.04% median=$0.376 exit=59.14%
+dog_take_profit anchor=start-1h vol=50k-100k fav=all dog=all target=0.45 n=996 total=$4,119.62 avg=$4.136 roi=82.72% win=50.00% median=$0.028 exit=66.87%
+dog_take_profit anchor=start-12h vol=all fav=all dog=0.00-0.10 target=0.50 n=261 total=$3,731.75 avg=$14.298 roi=285.96% win=22.99% median=$-5.000 exit=22.99%
+dog_take_profit anchor=start-12h vol=all fav=all dog=0.00-0.10 target=0.45 n=261 total=$3,718.39 avg=$14.247 roi=284.93% win=27.20% median=$-5.000 exit=27.20%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=198 total=$3,421.41 avg=$17.280 roi=345.60% win=22.73% median=$-5.000 exit=22.73%
+dog_take_profit anchor=start-12h vol=all fav=all dog=all target=0.50 n=6368 total=$3,386.54 avg=$0.532 roi=10.64% win=66.06% median=$0.495 exit=66.06%
+dog_take_profit anchor=start-12h vol=all fav=all dog=all target=0.45 n=6368 total=$3,307.70 avg=$0.519 roi=10.39% win=53.27% median=$0.172 exit=73.51%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=198 total=$3,157.17 avg=$15.945 roi=318.91% win=24.75% median=$-5.000 exit=24.75%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=all target=0.50 n=3183 total=$3,116.11 avg=$0.979 roi=19.58% win=67.48% median=$0.618 exit=67.48%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=0.00-0.10 target=0.50 n=114 total=$2,992.36 avg=$26.249 roi=524.98% win=24.56% median=$-5.000 exit=24.56%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=all target=0.50 n=4784 total=$2,827.60 avg=$0.591 roi=11.82% win=64.99% median=$0.495 exit=64.99%
+dog_take_profit anchor=start-6h vol=all fav=all dog=0.00-0.10 target=0.50 n=315 total=$2,776.89 avg=$8.816 roi=176.31% win=26.98% median=$-5.000 exit=26.98%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=0.00-0.10 target=0.45 n=114 total=$2,689.25 avg=$23.590 roi=471.80% win=26.32% median=$-5.000 exit=26.32%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=all target=0.45 n=3183 total=$2,667.53 avg=$0.838 roi=16.76% win=55.77% median=$0.172 exit=74.40%
+dog_take_profit anchor=start-6h vol=all fav=all dog=all target=0.50 n=6744 total=$2,667.01 avg=$0.395 roi=7.91% win=64.80% median=$0.556 exit=64.80%
+dog_take_profit anchor=start-6h vol=all fav=all dog=0.00-0.10 target=0.45 n=315 total=$2,579.38 avg=$8.188 roi=163.77% win=28.89% median=$-5.000 exit=28.89%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=all target=0.45 n=4784 total=$2,542.82 avg=$0.532 roi=10.63% win=53.22% median=$0.172 exit=72.28%
+dog_hold anchor=created+2h vol=all fav=all dog=all target=resolution n=5629 total=$2,502.96 avg=$0.445 roi=8.89% win=38.69% median=$-5.000
+dog_take_profit anchor=start-6h vol=all fav=all dog=all target=0.45 n=6744 total=$2,485.25 avg=$0.369 roi=7.37% win=55.49% median=$0.233 exit=72.06%
+dog_hold anchor=created+30m vol=all fav=all dog=all target=resolution n=4283 total=$2,340.82 avg=$0.547 roi=10.93% win=42.00% median=$-5.000
+dog_take_profit anchor=created+2h vol=all fav=all dog=all target=0.50 n=5629 total=$2,339.31 avg=$0.416 roi=8.31% win=76.50% median=$0.376 exit=76.51%
+dog_take_profit anchor=start-1h vol=<10k fav=all dog=all target=0.50 n=1873 total=$2,198.22 avg=$1.174 roi=23.47% win=70.05% median=$0.814 exit=70.10%
+dog_take_profit anchor=start-12h vol=50k-100k fav=all dog=all target=0.50 n=970 total=$2,139.96 avg=$2.206 roi=44.12% win=61.65% median=$0.376 exit=61.65%
+dog_hold anchor=created+30m vol=10k+ fav=all dog=all target=resolution n=3151 total=$2,139.33 avg=$0.679 roi=13.58% win=42.91% median=$-5.000
+dog_take_profit anchor=start-1h vol=<10k fav=all dog=all target=0.45 n=1873 total=$2,014.69 avg=$1.076 roi=21.51% win=60.28% median=$0.422 exit=76.62%
+dog_take_profit anchor=start-12h vol=50k-100k fav=all dog=all target=0.45 n=970 total=$1,974.82 avg=$2.036 roi=40.72% win=49.90% median=$0.000 exit=69.79%
+dog_hold anchor=created+30m vol=50k+ fav=all dog=all target=resolution n=2203 total=$1,947.44 avg=$0.884 roi=17.68% win=43.76% median=$-5.000
+dog_hold anchor=created+2h vol=10k+ fav=all dog=all target=resolution n=4115 total=$1,929.76 avg=$0.469 roi=9.38% win=39.42% median=$-5.000
+dog_take_profit anchor=start-6h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=226 total=$1,836.85 avg=$8.128 roi=162.55% win=22.12% median=$-5.000 exit=22.12%
+dog_take_profit anchor=created+30m vol=all fav=all dog=all target=0.50 n=4283 total=$1,692.15 avg=$0.395 roi=7.90% win=82.28% median=$0.208 exit=82.35%
+dog_take_profit anchor=start-6h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=226 total=$1,659.70 avg=$7.344 roi=146.88% win=23.45% median=$-5.000 exit=23.45%
+dog_take_profit anchor=start-6h vol=<10k fav=all dog=all target=0.50 n=1789 total=$1,593.26 avg=$0.891 roi=17.81% win=69.59% median=$0.747 exit=69.59%
+dog_take_profit anchor=created+2h vol=all fav=all dog=all target=0.45 n=5629 total=$1,591.19 avg=$0.283 roi=5.65% win=48.68% median=$0.000 exit=82.63%
+dog_hold anchor=created+2h vol=50k+ fav=all dog=all target=resolution n=2770 total=$1,523.41 avg=$0.550 roi=11.00% win=39.60% median=$-5.000
+
+Top ROI, n>=200
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=245 total=$11,122.17 avg=$45.397 roi=907.93% win=20.00% median=$-5.000 exit=20.00%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=245 total=$10,063.87 avg=$41.077 roi=821.54% win=21.63% median=$-5.000 exit=21.63%
+dog_take_profit anchor=start-1h vol=all fav=all dog=0.00-0.10 target=0.50 n=354 total=$12,309.06 avg=$34.771 roi=695.43% win=25.71% median=$-5.000 exit=25.71%
+dog_take_profit anchor=start-1h vol=all fav=all dog=0.00-0.10 target=0.45 n=354 total=$11,250.83 avg=$31.782 roi=635.64% win=28.25% median=$-5.000 exit=28.25%
+dog_take_profit anchor=start-12h vol=all fav=all dog=0.00-0.10 target=0.50 n=261 total=$3,731.75 avg=$14.298 roi=285.96% win=22.99% median=$-5.000 exit=22.99%
+dog_take_profit anchor=start-12h vol=all fav=all dog=0.00-0.10 target=0.45 n=261 total=$3,718.39 avg=$14.247 roi=284.93% win=27.20% median=$-5.000 exit=27.20%
+dog_take_profit anchor=start-6h vol=all fav=all dog=0.00-0.10 target=0.50 n=315 total=$2,776.89 avg=$8.816 roi=176.31% win=26.98% median=$-5.000 exit=26.98%
+dog_take_profit anchor=start-6h vol=all fav=all dog=0.00-0.10 target=0.45 n=315 total=$2,579.38 avg=$8.188 roi=163.77% win=28.89% median=$-5.000 exit=28.89%
+dog_take_profit anchor=start-6h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=226 total=$1,836.85 avg=$8.128 roi=162.55% win=22.12% median=$-5.000 exit=22.12%
+dog_take_profit anchor=start-6h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=226 total=$1,659.70 avg=$7.344 roi=146.88% win=23.45% median=$-5.000 exit=23.45%
+dog_take_profit anchor=start-1h vol=250k+ fav=all dog=all target=0.50 n=916 total=$5,666.95 avg=$6.187 roi=123.73% win=70.20% median=$0.747 exit=70.20%
+dog_take_profit anchor=start-1h vol=250k+ fav=all dog=all target=0.45 n=916 total=$5,002.52 avg=$5.461 roi=109.23% win=61.57% median=$0.422 exit=76.20%
+dog_take_profit anchor=start-1h vol=50k-100k fav=all dog=all target=0.50 n=996 total=$4,550.05 avg=$4.568 roi=91.37% win=59.04% median=$0.376 exit=59.14%
+dog_take_profit anchor=start-1h vol=50k-100k fav=all dog=all target=0.45 n=996 total=$4,119.62 avg=$4.136 roi=82.72% win=50.00% median=$0.028 exit=66.87%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=all target=0.50 n=3228 total=$10,458.94 avg=$3.240 roi=64.80% win=65.61% median=$0.618 exit=65.64%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=all target=0.45 n=3228 total=$9,292.02 avg=$2.879 roi=57.57% win=57.09% median=$0.233 exit=72.49%
+dog_hold anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=resolution n=213 total=$589.40 avg=$2.767 roi=55.34% win=23.47% median=$-5.000
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=all target=0.50 n=2232 total=$5,908.90 avg=$2.647 roi=52.95% win=68.55% median=$0.747 exit=68.55%
+dog_take_profit anchor=start-1h vol=<10k fav=all dog=0.10-0.20 target=0.50 n=218 total=$572.40 avg=$2.626 roi=52.51% win=45.41% median=$-5.000 exit=45.41%
+dog_take_profit anchor=start-1h vol=<10k fav=all dog=0.10-0.20 target=0.45 n=218 total=$515.94 avg=$2.367 roi=47.33% win=48.62% median=$-5.000 exit=48.62%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=all target=0.45 n=2232 total=$5,172.40 avg=$2.317 roi=46.35% win=60.26% median=$0.294 exit=75.00%
+dog_hold anchor=start-6h vol=50k+ fav=all dog=0.10-0.20 target=resolution n=307 total=$691.00 avg=$2.251 roi=45.02% win=21.17% median=$-5.000
+dog_take_profit anchor=start-12h vol=50k-100k fav=all dog=all target=0.50 n=970 total=$2,139.96 avg=$2.206 roi=44.12% win=61.65% median=$0.376 exit=61.65%
+dog_hold anchor=start-1h vol=50k+ fav=all dog=0.10-0.20 target=resolution n=324 total=$694.58 avg=$2.144 roi=42.88% win=21.91% median=$-5.000
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.60 n=213 total=$444.15 avg=$2.085 roi=41.70% win=37.09% median=$-5.000 exit=37.09%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.50 n=213 total=$441.87 avg=$2.075 roi=41.49% win=44.13% median=$-5.000 exit=44.13%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=all target=0.50 n=4963 total=$10,147.65 avg=$2.045 roi=40.89% win=62.00% median=$0.495 exit=62.02%
+dog_take_profit anchor=start-12h vol=50k-100k fav=all dog=all target=0.45 n=970 total=$1,974.82 avg=$2.036 roi=40.72% win=49.90% median=$0.000 exit=69.79%
+dog_hold anchor=created+30m vol=50k+ fav=all dog=0.35-0.40 target=resolution n=289 total=$572.35 avg=$1.980 roi=39.61% win=51.21% median=$7.658
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.55 n=213 total=$421.00 avg=$1.977 roi=39.53% win=39.91% median=$-5.000 exit=39.91%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.45 n=213 total=$419.13 avg=$1.968 roi=39.35% win=47.89% median=$-5.000 exit=47.89%
+dog_hold anchor=created+30m vol=100k+ fav=all dog=0.35-0.40 target=resolution n=221 total=$420.31 avg=$1.902 roi=38.04% win=50.23% median=$7.658
+dog_hold anchor=start-12h vol=50k+ fav=all dog=0.10-0.20 target=resolution n=280 total=$528.70 avg=$1.888 roi=37.76% win=20.36% median=$-5.000
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.65 n=213 total=$400.95 avg=$1.882 roi=37.65% win=33.33% median=$-5.000 exit=33.33%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=all target=0.45 n=4963 total=$9,195.49 avg=$1.853 roi=37.06% win=54.28% median=$0.172 exit=69.27%
+dog_take_profit anchor=start-1h vol=all fav=all dog=all target=0.50 n=6836 total=$12,345.87 avg=$1.806 roi=36.12% win=64.20% median=$0.618 exit=64.23%
+dog_hold anchor=created+30m vol=10k+ fav=all dog=0.35-0.40 target=resolution n=383 total=$671.86 avg=$1.754 roi=35.08% win=49.61% median=$1.944
+dog_take_profit anchor=created+30m vol=100k+ fav=all dog=0.35-0.40 target=0.75 n=221 total=$380.34 avg=$1.721 roi=34.42% win=66.52% median=$4.740 exit=66.52%
+dog_take_profit anchor=created+30m vol=100k+ fav=all dog=0.35-0.40 target=0.80 n=221 total=$369.69 avg=$1.673 roi=33.46% win=61.99% median=$5.256 exit=61.99%
+dog_take_profit anchor=created+30m vol=100k+ fav=all dog=0.35-0.40 target=0.70 n=221 total=$365.85 avg=$1.655 roi=33.11% win=70.59% median=$4.211 exit=70.59%
+dog_take_profit anchor=created+30m vol=50k+ fav=all dog=0.35-0.40 target=0.80 n=289 total=$477.62 avg=$1.653 roi=33.05% win=61.94% median=$5.256 exit=61.94%
+dog_hold anchor=created+30m vol=50k+ fav=all dog=0.25-0.30 target=resolution n=230 total=$379.77 avg=$1.651 roi=33.02% win=34.35% median=$-5.000
+dog_take_profit anchor=start-1h vol=all fav=all dog=all target=0.45 n=6836 total=$11,210.17 avg=$1.640 roi=32.80% win=55.92% median=$0.233 exit=71.28%
+dog_take_profit anchor=created+30m vol=50k+ fav=all dog=0.35-0.40 target=0.70 n=289 total=$473.33 avg=$1.638 roi=32.76% win=70.59% median=$4.091 exit=70.59%
+dog_take_profit anchor=created+2h vol=all fav=all dog=0.10-0.20 target=0.50 n=329 total=$537.68 avg=$1.634 roi=32.69% win=41.64% median=$-5.000 exit=41.64%
+dog_take_profit anchor=created+30m vol=50k+ fav=all dog=0.35-0.40 target=0.75 n=289 total=$470.14 avg=$1.627 roi=32.54% win=65.74% median=$4.740 exit=65.74%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.75 n=213 total=$344.37 avg=$1.617 roi=32.34% win=27.70% median=$-5.000 exit=27.70%
+dog_take_profit anchor=created+2h vol=all fav=all dog=0.10-0.20 target=0.45 n=329 total=$531.71 avg=$1.616 roi=32.32% win=46.20% median=$-5.000 exit=46.20%
+dog_take_profit anchor=created+30m vol=100k+ fav=all dog=0.35-0.40 target=0.65 n=221 total=$350.90 avg=$1.588 roi=31.76% win=75.11% median=$3.553 exit=75.11%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=0.10-0.20 target=0.80 n=213 total=$336.91 avg=$1.582 roi=31.63% win=25.82% median=$-5.000 exit=25.82%
+
+Top split configs by total profit
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=all dog=all target=0.60 n=3151 total=$517.56 avg=$0.164 roi=3.29% win=71.22% median=$0.550 exit=70.93%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.50-0.80 dog=all target=0.60 n=2977 total=$507.98 avg=$0.171 roi=3.41% win=73.93% median=$0.550 exit=73.66%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.75 dog=all target=0.60 n=1882 total=$494.35 avg=$0.263 roi=5.25% win=67.69% median=$0.975 exit=67.38%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.50-0.80 dog=all target=0.60 n=4026 total=$493.30 avg=$0.123 roi=2.45% win=72.31% median=$0.550 exit=72.11%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=all dog=all target=0.60 n=2203 total=$492.48 avg=$0.224 roi=4.47% win=72.17% median=$0.575 exit=71.95%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=all dog=all target=0.65 n=2203 total=$488.98 avg=$0.222 roi=4.44% win=66.59% median=$0.800 exit=66.36%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=all dog=all target=0.60 n=4283 total=$483.46 avg=$0.113 roi=2.26% win=69.27% median=$0.550 exit=69.06%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=all dog=all target=0.65 n=3151 total=$481.56 avg=$0.153 roi=3.06% win=65.41% median=$0.800 exit=65.12%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=0.50-0.80 dog=all target=0.60 n=2083 total=$472.60 avg=$0.227 roi=4.54% win=74.75% median=$0.600 exit=74.56%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.50-0.80 dog=all target=0.65 n=2977 total=$464.73 avg=$0.156 roi=3.12% win=67.82% median=$0.800 exit=67.55%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=0.50-0.80 dog=all target=0.65 n=2083 total=$464.35 avg=$0.223 roi=4.46% win=68.89% median=$0.800 exit=68.70%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.75 dog=all target=0.65 n=1882 total=$444.10 avg=$0.236 roi=4.72% win=61.69% median=$1.150 exit=61.37%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=all dog=all target=0.65 n=1597 total=$431.31 avg=$0.270 roi=5.40% win=67.13% median=$0.825 exit=67.00%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=all dog=all target=0.60 n=1597 total=$430.81 avg=$0.270 roi=5.40% win=72.70% median=$0.625 exit=72.57%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.50-0.80 dog=all target=0.65 n=4026 total=$426.05 avg=$0.106 roi=2.12% win=66.24% median=$0.800 exit=66.05%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=all dog=all target=0.50 n=4283 total=$421.96 avg=$0.099 roi=1.97% win=82.40% median=$0.100 exit=82.35%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.60-0.75 dog=all target=0.60 n=1421 total=$419.95 avg=$0.296 roi=5.91% win=64.81% median=$1.125 exit=64.53%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.75 dog=all target=0.55 n=1882 total=$416.60 avg=$0.221 roi=4.43% win=72.32% median=$0.775 exit=72.00%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=0.50-0.80 dog=all target=0.60 n=1503 total=$413.30 avg=$0.275 roi=5.50% win=75.52% median=$0.625 exit=75.38%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.70 dog=all target=0.60 n=1467 total=$411.02 avg=$0.280 roi=5.60% win=72.12% median=$0.975 exit=71.78%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=0.50-0.80 dog=all target=0.65 n=1503 total=$410.55 avg=$0.273 roi=5.46% win=69.66% median=$0.850 exit=69.53%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=all dog=all target=0.65 n=4283 total=$410.46 avg=$0.096 roi=1.92% win=63.44% median=$0.775 exit=63.23%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=all dog=all target=0.70 n=2203 total=$402.98 avg=$0.183 roi=3.66% win=60.78% median=$1.025 exit=60.51%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=all dog=all target=0.75 n=1597 total=$400.06 avg=$0.251 roi=5.01% win=57.73% median=$1.275 exit=57.55%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=all dog=all target=0.70 n=1597 total=$397.81 avg=$0.249 roi=4.98% win=61.80% median=$1.050 exit=61.62%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.70 dog=all target=0.65 n=1467 total=$394.77 avg=$0.269 roi=5.38% win=66.26% median=$1.150 exit=65.92%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.75 dog=all target=0.50 n=1882 total=$392.85 avg=$0.209 roi=4.17% win=79.01% median=$0.575 exit=78.69%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.55-0.75 dog=all target=0.60 n=1385 total=$388.57 avg=$0.281 roi=5.61% win=68.09% median=$1.000 exit=67.65%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=all dog=all target=0.55 n=3151 total=$387.81 avg=$0.123 roi=2.46% win=76.13% median=$0.325 exit=75.88%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=0.50-0.80 dog=all target=0.75 n=1503 total=$385.55 avg=$0.257 roi=5.13% win=59.95% median=$1.275 exit=59.81%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=0.50-0.80 dog=all target=0.70 n=1503 total=$384.80 avg=$0.256 roi=5.12% win=64.20% median=$1.050 exit=64.07%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=0.50-0.80 dog=all target=0.70 n=2083 total=$384.60 avg=$0.185 roi=3.69% win=62.89% median=$1.050 exit=62.70%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=all dog=all target=0.70 n=3151 total=$381.56 avg=$0.121 roi=2.42% win=59.85% median=$1.025 exit=59.47%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=all dog=all target=0.75 n=2203 total=$379.98 avg=$0.172 roi=3.45% win=56.47% median=$1.275 exit=56.20%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.60-0.75 dog=all target=0.55 n=1421 total=$377.70 avg=$0.266 roi=5.32% win=69.60% median=$0.925 exit=69.32%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=all dog=all target=0.80 n=2203 total=$377.48 avg=$0.171 roi=3.43% win=52.93% median=$1.525 exit=52.66%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=all dog=all target=0.55 n=2203 total=$373.98 avg=$0.170 roi=3.40% win=76.76% median=$0.375 exit=76.53%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.60-0.75 dog=all target=0.65 n=1421 total=$372.95 avg=$0.262 roi=5.25% win=58.83% median=$1.325 exit=58.55%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.55-0.75 dog=all target=0.65 n=1385 total=$372.57 avg=$0.269 roi=5.38% win=62.53% median=$1.175 exit=62.09%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.50-0.80 dog=all target=0.70 n=2977 total=$371.98 avg=$0.125 roi=2.50% win=62.08% median=$1.025 exit=61.74%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.50-0.80 dog=all target=0.55 n=2977 total=$369.48 avg=$0.124 roi=2.48% win=78.94% median=$0.325 exit=78.67%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.75 dog=all target=0.70 n=1882 total=$366.35 avg=$0.195 roi=3.89% win=56.06% median=$1.325 exit=55.58%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.55-0.70 dog=all target=0.70 n=1467 total=$364.52 avg=$0.248 roi=4.97% win=60.87% median=$1.350 exit=60.33%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=all dog=all target=0.55 n=4283 total=$362.71 avg=$0.085 roi=1.69% win=74.50% median=$0.325 exit=74.32%
+split_sell_fav_now_dog_target anchor=created+30m vol=100k+ fav=all dog=all target=0.80 n=1597 total=$361.81 avg=$0.227 roi=4.53% win=53.54% median=$1.525 exit=53.35%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=0.50-0.80 dog=all target=0.75 n=2083 total=$358.60 avg=$0.172 roi=3.44% win=58.38% median=$1.275 exit=58.19%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.60-0.75 dog=all target=0.60 n=1057 total=$358.15 avg=$0.339 roi=6.78% win=66.23% median=$1.150 exit=65.85%
+split_sell_fav_now_dog_target anchor=created+30m vol=50k+ fav=0.50-0.80 dog=all target=0.80 n=2083 total=$357.60 avg=$0.172 roi=3.43% win=54.73% median=$1.525 exit=54.54%
+split_sell_fav_now_dog_target anchor=created+30m vol=all fav=0.60-0.75 dog=all target=0.50 n=1421 total=$353.95 avg=$0.249 roi=4.98% win=75.86% median=$0.700 exit=75.58%
+split_sell_fav_now_dog_target anchor=created+30m vol=10k+ fav=0.60-0.75 dog=all target=0.65 n=1057 total=$353.40 avg=$0.334 roi=6.69% win=61.02% median=$1.350 exit=60.64%
+
+Top dog hold/take-profit configs
+dog_take_profit anchor=start-1h vol=all fav=all dog=all target=0.50 n=6836 total=$12,345.87 avg=$1.806 roi=36.12% win=64.20% median=$0.618 exit=64.23%
+dog_take_profit anchor=start-1h vol=all fav=all dog=0.00-0.10 target=0.50 n=354 total=$12,309.06 avg=$34.771 roi=695.43% win=25.71% median=$-5.000 exit=25.71%
+dog_take_profit anchor=start-1h vol=all fav=all dog=0.00-0.10 target=0.45 n=354 total=$11,250.83 avg=$31.782 roi=635.64% win=28.25% median=$-5.000 exit=28.25%
+dog_take_profit anchor=start-1h vol=all fav=all dog=all target=0.45 n=6836 total=$11,210.17 avg=$1.640 roi=32.80% win=55.92% median=$0.233 exit=71.28%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=245 total=$11,122.17 avg=$45.397 roi=907.93% win=20.00% median=$-5.000 exit=20.00%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=all target=0.50 n=3228 total=$10,458.94 avg=$3.240 roi=64.80% win=65.61% median=$0.618 exit=65.64%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=0.00-0.10 target=0.50 n=130 total=$10,333.47 avg=$79.488 roi=1589.76% win=20.00% median=$-5.000 exit=20.00%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=all target=0.50 n=4963 total=$10,147.65 avg=$2.045 roi=40.89% win=62.00% median=$0.495 exit=62.02%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=245 total=$10,063.87 avg=$41.077 roi=821.54% win=21.63% median=$-5.000 exit=21.63%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=all target=0.45 n=3228 total=$9,292.02 avg=$2.879 roi=57.57% win=57.09% median=$0.233 exit=72.49%
+dog_take_profit anchor=start-1h vol=50k+ fav=all dog=0.00-0.10 target=0.45 n=130 total=$9,258.80 avg=$71.222 roi=1424.43% win=20.77% median=$-5.000 exit=20.77%
+dog_take_profit anchor=start-1h vol=10k+ fav=all dog=all target=0.45 n=4963 total=$9,195.49 avg=$1.853 roi=37.06% win=54.28% median=$0.172 exit=69.27%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=all target=0.50 n=2232 total=$5,908.90 avg=$2.647 roi=52.95% win=68.55% median=$0.747 exit=68.55%
+dog_take_profit anchor=start-1h vol=250k+ fav=all dog=all target=0.50 n=916 total=$5,666.95 avg=$6.187 roi=123.73% win=70.20% median=$0.747 exit=70.20%
+dog_take_profit anchor=start-1h vol=100k+ fav=all dog=all target=0.45 n=2232 total=$5,172.40 avg=$2.317 roi=46.35% win=60.26% median=$0.294 exit=75.00%
+dog_take_profit anchor=start-1h vol=250k+ fav=all dog=all target=0.45 n=916 total=$5,002.52 avg=$5.461 roi=109.23% win=61.57% median=$0.422 exit=76.20%
+dog_take_profit anchor=start-1h vol=50k-100k fav=all dog=all target=0.50 n=996 total=$4,550.05 avg=$4.568 roi=91.37% win=59.04% median=$0.376 exit=59.14%
+dog_take_profit anchor=start-1h vol=50k-100k fav=all dog=all target=0.45 n=996 total=$4,119.62 avg=$4.136 roi=82.72% win=50.00% median=$0.028 exit=66.87%
+dog_take_profit anchor=start-12h vol=all fav=all dog=0.00-0.10 target=0.50 n=261 total=$3,731.75 avg=$14.298 roi=285.96% win=22.99% median=$-5.000 exit=22.99%
+dog_take_profit anchor=start-12h vol=all fav=all dog=0.00-0.10 target=0.45 n=261 total=$3,718.39 avg=$14.247 roi=284.93% win=27.20% median=$-5.000 exit=27.20%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=198 total=$3,421.41 avg=$17.280 roi=345.60% win=22.73% median=$-5.000 exit=22.73%
+dog_take_profit anchor=start-12h vol=all fav=all dog=all target=0.50 n=6368 total=$3,386.54 avg=$0.532 roi=10.64% win=66.06% median=$0.495 exit=66.06%
+dog_take_profit anchor=start-12h vol=all fav=all dog=all target=0.45 n=6368 total=$3,307.70 avg=$0.519 roi=10.39% win=53.27% median=$0.172 exit=73.51%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=198 total=$3,157.17 avg=$15.945 roi=318.91% win=24.75% median=$-5.000 exit=24.75%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=all target=0.50 n=3183 total=$3,116.11 avg=$0.979 roi=19.58% win=67.48% median=$0.618 exit=67.48%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=0.00-0.10 target=0.50 n=114 total=$2,992.36 avg=$26.249 roi=524.98% win=24.56% median=$-5.000 exit=24.56%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=all target=0.50 n=4784 total=$2,827.60 avg=$0.591 roi=11.82% win=64.99% median=$0.495 exit=64.99%
+dog_take_profit anchor=start-6h vol=all fav=all dog=0.00-0.10 target=0.50 n=315 total=$2,776.89 avg=$8.816 roi=176.31% win=26.98% median=$-5.000 exit=26.98%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=0.00-0.10 target=0.45 n=114 total=$2,689.25 avg=$23.590 roi=471.80% win=26.32% median=$-5.000 exit=26.32%
+dog_take_profit anchor=start-12h vol=50k+ fav=all dog=all target=0.45 n=3183 total=$2,667.53 avg=$0.838 roi=16.76% win=55.77% median=$0.172 exit=74.40%
+dog_take_profit anchor=start-6h vol=all fav=all dog=all target=0.50 n=6744 total=$2,667.01 avg=$0.395 roi=7.91% win=64.80% median=$0.556 exit=64.80%
+dog_take_profit anchor=start-6h vol=all fav=all dog=0.00-0.10 target=0.45 n=315 total=$2,579.38 avg=$8.188 roi=163.77% win=28.89% median=$-5.000 exit=28.89%
+dog_take_profit anchor=start-12h vol=10k+ fav=all dog=all target=0.45 n=4784 total=$2,542.82 avg=$0.532 roi=10.63% win=53.22% median=$0.172 exit=72.28%
+dog_hold anchor=created+2h vol=all fav=all dog=all target=resolution n=5629 total=$2,502.96 avg=$0.445 roi=8.89% win=38.69% median=$-5.000
+dog_take_profit anchor=start-6h vol=all fav=all dog=all target=0.45 n=6744 total=$2,485.25 avg=$0.369 roi=7.37% win=55.49% median=$0.233 exit=72.06%
+dog_hold anchor=created+30m vol=all fav=all dog=all target=resolution n=4283 total=$2,340.82 avg=$0.547 roi=10.93% win=42.00% median=$-5.000
+dog_take_profit anchor=created+2h vol=all fav=all dog=all target=0.50 n=5629 total=$2,339.31 avg=$0.416 roi=8.31% win=76.50% median=$0.376 exit=76.51%
+dog_take_profit anchor=start-1h vol=<10k fav=all dog=all target=0.50 n=1873 total=$2,198.22 avg=$1.174 roi=23.47% win=70.05% median=$0.814 exit=70.10%
+dog_take_profit anchor=start-12h vol=50k-100k fav=all dog=all target=0.50 n=970 total=$2,139.96 avg=$2.206 roi=44.12% win=61.65% median=$0.376 exit=61.65%
+dog_hold anchor=created+30m vol=10k+ fav=all dog=all target=resolution n=3151 total=$2,139.33 avg=$0.679 roi=13.58% win=42.91% median=$-5.000
+dog_take_profit anchor=start-1h vol=<10k fav=all dog=all target=0.45 n=1873 total=$2,014.69 avg=$1.076 roi=21.51% win=60.28% median=$0.422 exit=76.62%
+dog_take_profit anchor=start-12h vol=50k-100k fav=all dog=all target=0.45 n=970 total=$1,974.82 avg=$2.036 roi=40.72% win=49.90% median=$0.000 exit=69.79%
+dog_hold anchor=created+30m vol=50k+ fav=all dog=all target=resolution n=2203 total=$1,947.44 avg=$0.884 roi=17.68% win=43.76% median=$-5.000
+dog_hold anchor=created+2h vol=10k+ fav=all dog=all target=resolution n=4115 total=$1,929.76 avg=$0.469 roi=9.38% win=39.42% median=$-5.000
+dog_take_profit anchor=start-6h vol=10k+ fav=all dog=0.00-0.10 target=0.50 n=226 total=$1,836.85 avg=$8.128 roi=162.55% win=22.12% median=$-5.000 exit=22.12%
+dog_take_profit anchor=created+30m vol=all fav=all dog=all target=0.50 n=4283 total=$1,692.15 avg=$0.395 roi=7.90% win=82.28% median=$0.208 exit=82.35%
+dog_take_profit anchor=start-6h vol=10k+ fav=all dog=0.00-0.10 target=0.45 n=226 total=$1,659.70 avg=$7.344 roi=146.88% win=23.45% median=$-5.000 exit=23.45%
+dog_take_profit anchor=start-6h vol=<10k fav=all dog=all target=0.50 n=1789 total=$1,593.26 avg=$0.891 roi=17.81% win=69.59% median=$0.747 exit=69.59%
+dog_take_profit anchor=created+2h vol=all fav=all dog=all target=0.45 n=5629 total=$1,591.19 avg=$0.283 roi=5.65% win=48.68% median=$0.000 exit=82.63%
+dog_hold anchor=created+2h vol=50k+ fav=all dog=all target=resolution n=2770 total=$1,523.41 avg=$0.550 roi=11.00% win=39.60% median=$-5.000
+
+Top favorite hold configs
+favorite_hold anchor=start-6h vol=all fav=0.60-0.75 dog=all target=resolution n=2886 total=$528.67 avg=$0.183 roi=3.66% win=68.43% median=$2.092
+favorite_hold anchor=start-6h vol=10k-50k fav=all dog=all target=resolution n=1727 total=$506.39 avg=$0.293 roi=5.86% win=71.34% median=$1.536
+favorite_hold anchor=start-1h vol=all fav=0.60-0.75 dog=all target=resolution n=2934 total=$498.49 avg=$0.170 roi=3.40% win=68.61% median=$2.092
+favorite_hold anchor=start-6h vol=all fav=0.55-0.75 dog=all target=resolution n=4043 total=$485.73 avg=$0.120 roi=2.40% win=64.93% median=$2.143
+favorite_hold anchor=start-1h vol=10k-50k fav=all dog=all target=resolution n=1735 total=$473.96 avg=$0.273 roi=5.46% win=71.82% median=$1.536
+favorite_hold anchor=start-1h vol=10k-50k fav=0.55-0.75 dog=all target=resolution n=995 total=$456.68 avg=$0.459 roi=9.18% win=70.25% median=$2.299
+favorite_hold anchor=start-1h vol=all fav=0.60-0.70 dog=all target=resolution n=2109 total=$447.42 avg=$0.212 roi=4.24% win=67.05% median=$2.407
+favorite_hold anchor=start-6h vol=10k-50k fav=0.50-0.80 dog=all target=resolution n=1406 total=$447.27 avg=$0.318 roi=6.36% win=67.07% median=$1.993
+favorite_hold anchor=start-6h vol=10k-50k fav=0.55-0.75 dog=all target=resolution n=1009 total=$432.17 avg=$0.428 roi=8.57% win=69.28% median=$2.246
+favorite_hold anchor=start-6h vol=all fav=0.60-0.70 dog=all target=resolution n=2057 total=$425.01 avg=$0.207 roi=4.13% win=66.41% median=$2.463
+favorite_hold anchor=start-1h vol=10k-50k fav=0.50-0.80 dog=all target=resolution n=1388 total=$421.79 avg=$0.304 roi=6.08% win=67.29% median=$1.993
+favorite_hold anchor=start-6h vol=10k+ fav=0.55-0.75 dog=all target=resolution n=3003 total=$398.90 avg=$0.133 roi=2.66% win=65.07% median=$2.194
+favorite_hold anchor=start-1h vol=10k-50k fav=0.60-0.75 dog=all target=resolution n=737 total=$397.62 avg=$0.540 roi=10.79% win=73.95% median=$2.194
+favorite_hold anchor=start-12h vol=10k-50k fav=all dog=all target=resolution n=1601 total=$395.13 avg=$0.247 roi=4.94% win=69.08% median=$1.579
+favorite_hold anchor=start-6h vol=10k+ fav=0.60-0.75 dog=all target=resolution n=2135 total=$394.56 avg=$0.185 roi=3.70% win=68.38% median=$2.092
+favorite_hold anchor=start-6h vol=10k-50k fav=0.60-0.75 dog=all target=resolution n=741 total=$386.00 avg=$0.521 roi=10.42% win=73.14% median=$2.143
+favorite_hold anchor=start-6h vol=all fav=0.55-0.70 dog=all target=resolution n=3214 total=$382.07 avg=$0.119 roi=2.38% win=62.73% median=$2.519
+favorite_hold anchor=start-6h vol=10k+ fav=0.55-0.70 dog=all target=resolution n=2393 total=$375.38 avg=$0.157 roi=3.14% win=63.23% median=$2.519
+favorite_hold anchor=start-1h vol=10k+ fav=0.60-0.70 dog=all target=resolution n=1554 total=$371.23 avg=$0.239 roi=4.78% win=67.37% median=$2.407
+favorite_hold anchor=start-6h vol=10k+ fav=0.60-0.70 dog=all target=resolution n=1525 total=$371.04 avg=$0.243 roi=4.87% win=66.82% median=$2.463
+favorite_hold anchor=start-1h vol=all fav=0.60-0.65 dog=all target=resolution n=1119 total=$369.04 avg=$0.330 roi=6.60% win=66.22% median=$2.874
+favorite_hold anchor=start-6h vol=all fav=0.60-0.65 dog=all target=resolution n=1121 total=$368.47 avg=$0.329 roi=6.57% win=65.66% median=$2.874
+favorite_hold anchor=start-12h vol=10k-50k fav=0.50-0.80 dog=all target=resolution n=1348 total=$366.69 avg=$0.272 roi=5.44% win=65.36% median=$1.944
+favorite_hold anchor=start-6h vol=10k+ fav=0.60-0.65 dog=all target=resolution n=834 total=$361.68 avg=$0.434 roi=8.67% win=67.03% median=$2.874
+favorite_hold anchor=start-1h vol=10k+ fav=0.60-0.65 dog=all target=resolution n=835 total=$357.80 avg=$0.428 roi=8.57% win=67.54% median=$2.874
+favorite_hold anchor=start-1h vol=all fav=0.55-0.75 dog=all target=resolution n=4072 total=$355.71 avg=$0.087 roi=1.75% win=64.91% median=$2.194
+favorite_hold anchor=start-1h vol=10k+ fav=0.60-0.75 dog=all target=resolution n=2149 total=$331.13 avg=$0.154 roi=3.08% win=68.31% median=$2.092
+favorite_hold anchor=start-1h vol=10k+ fav=0.55-0.70 dog=all target=resolution n=2388 total=$331.05 avg=$0.139 roi=2.77% win=63.61% median=$2.519
+favorite_hold anchor=start-6h vol=10k+ fav=0.50-0.80 dog=all target=resolution n=4195 total=$326.48 avg=$0.078 roi=1.56% win=63.50% median=$1.897
+favorite_hold anchor=start-1h vol=10k-50k fav=0.55-0.70 dog=all target=resolution n=794 total=$324.45 avg=$0.409 roi=8.17% win=67.51% median=$2.519
+favorite_hold anchor=start-1h vol=10k-50k fav=0.65-0.75 dog=all target=resolution n=472 total=$310.87 avg=$0.659 roi=13.17% win=78.18% median=$2.092
+favorite_hold anchor=start-12h vol=all fav=0.55-0.75 dog=all target=resolution n=3737 total=$308.25 avg=$0.082 roi=1.65% win=64.28% median=$2.143
+favorite_hold anchor=start-1h vol=all fav=0.55-0.70 dog=all target=resolution n=3247 total=$304.64 avg=$0.094 roi=1.88% win=62.95% median=$2.519
+favorite_hold anchor=start-6h vol=10k-50k fav=0.55-0.70 dog=all target=resolution n=796 total=$302.18 avg=$0.380 roi=7.59% win=66.21% median=$2.519
+favorite_hold anchor=start-12h vol=10k-50k fav=0.55-0.75 dog=all target=resolution n=909 total=$293.31 avg=$0.323 roi=6.45% win=68.10% median=$2.194
+favorite_hold anchor=start-1h vol=10k+ fav=0.55-0.75 dog=all target=resolution n=2983 total=$290.95 avg=$0.098 roi=1.95% win=65.04% median=$2.194
+favorite_hold anchor=start-12h vol=10k+ fav=0.55-0.70 dog=all target=resolution n=2288 total=$285.17 avg=$0.125 roi=2.49% win=62.76% median=$2.519
+favorite_hold anchor=start-6h vol=all fav=0.50-0.80 dog=all target=resolution n=5685 total=$282.22 avg=$0.050 roi=0.99% win=62.99% median=$1.897
+favorite_hold anchor=start-12h vol=all fav=0.60-0.75 dog=all target=resolution n=2643 total=$279.00 avg=$0.106 roi=2.11% win=67.39% median=$2.092
+favorite_hold anchor=start-6h vol=10k-50k fav=0.65-0.75 dog=all target=resolution n=472 total=$273.24 avg=$0.579 roi=11.58% win=77.12% median=$2.042
+favorite_hold anchor=start-12h vol=all fav=0.55-0.70 dog=all target=resolution n=2996 total=$272.19 avg=$0.091 roi=1.82% win=62.28% median=$2.519
+favorite_hold anchor=start-1h vol=50k+ fav=0.60-0.65 dog=all target=resolution n=570 total=$271.05 avg=$0.476 roi=9.51% win=68.07% median=$2.874
+favorite_hold anchor=start-1h vol=10k-50k fav=0.60-0.70 dog=all target=resolution n=536 total=$265.38 avg=$0.495 roi=9.90% win=71.27% median=$2.407
+favorite_hold anchor=start-12h vol=10k+ fav=0.55-0.75 dog=all target=resolution n=2853 total=$257.08 avg=$0.090 roi=1.80% win=64.35% median=$2.194
+favorite_hold anchor=start-6h vol=10k-50k fav=0.60-0.70 dog=all target=resolution n=528 total=$256.01 avg=$0.485 roi=9.70% win=70.08% median=$2.463
+favorite_hold anchor=start-12h vol=10k-50k fav=0.60-0.75 dog=all target=resolution n=661 total=$254.62 avg=$0.385 roi=7.70% win=71.71% median=$2.143
+favorite_hold anchor=start-6h vol=50k+ fav=0.60-0.65 dog=all target=resolution n=565 total=$248.92 avg=$0.441 roi=8.81% win=67.43% median=$2.874
+favorite_hold anchor=start-6h vol=10k+ fav=all dog=all target=resolution n=4955 total=$247.42 avg=$0.050 roi=1.00% win=66.72% median=$1.494
+favorite_hold anchor=start-6h vol=all fav=all dog=all target=resolution n=6744 total=$244.64 avg=$0.036 roi=0.73% win=66.56% median=$1.452
+favorite_hold anchor=start-12h vol=all fav=0.60-0.70 dog=all target=resolution n=1902 total=$242.94 avg=$0.128 roi=2.55% win=65.46% median=$2.407

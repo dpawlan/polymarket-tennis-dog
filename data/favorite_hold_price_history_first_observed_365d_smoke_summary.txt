@@ -1,0 +1,13 @@
+usable_results 189
+BUCKET 0.50-0.55 n=14 avg_price=0.5275 win_rate=0.5000 profit_per_share=-0.0275 roi_on_cost=-0.0467
+BUCKET 0.55-0.60 n=12 avg_price=0.5750 win_rate=0.3333 profit_per_share=-0.2417 roi_on_cost=-0.4248
+BUCKET 0.60-0.65 n=23 avg_price=0.6207 win_rate=0.5652 profit_per_share=-0.0554 roi_on_cost=-0.0863
+BUCKET 0.65-0.70 n=25 avg_price=0.6694 win_rate=0.7600 profit_per_share=0.0906 roi_on_cost=0.1344
+BUCKET 0.70-0.75 n=26 avg_price=0.7212 win_rate=0.8077 profit_per_share=0.0865 roi_on_cost=0.1227
+BUCKET 0.75-0.80 n=21 avg_price=0.7748 win_rate=0.8571 profit_per_share=0.0824 roi_on_cost=0.1071
+BUCKET 0.50-0.60 n=26 avg_price=0.5494 win_rate=0.4231 profit_per_share=-0.1263 roi_on_cost=-0.2212
+BUCKET 0.60-0.70 n=48 avg_price=0.6460 win_rate=0.6667 profit_per_share=0.0206 roi_on_cost=0.0286
+BUCKET 0.70-0.80 n=47 avg_price=0.7451 win_rate=0.8298 profit_per_share=0.0847 roi_on_cost=0.1158
+BUCKET 0.50-0.80 n=121 avg_price=0.6638 win_rate=0.6777 profit_per_share=0.0139 roi_on_cost=0.0088
+BUCKET 0.80-0.90 n=35 avg_price=0.8473 win_rate=0.6571 profit_per_share=-0.1901 roi_on_cost=-0.2244
+BUCKET 0.90-1.00 n=33 avg_price=0.9424 win_rate=0.9091 profit_per_share=-0.0333 roi_on_cost=-0.0378

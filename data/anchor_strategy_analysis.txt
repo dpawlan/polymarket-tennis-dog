@@ -1,0 +1,137 @@
+ANCHOR ANALYSIS: entry = first observed prices within 60m after anchor; $5 per trade
+rows 149300 unique anchor entries 29860
+
+HOLD TO RESOLUTION BY ANCHOR
+created+30m fav_hold n=4283 avg_price=0.6059 win=0.5496 total=$-1457.60 avg=$-0.340 roi=-6.81% median=$1.250
+created+30m dog_hold n=4283 avg_price=0.3940 win=0.4200 total=$2340.82 avg=$0.547 roi=10.93% median=$-5.000
+created+2h fav_hold n=5629 avg_price=0.6264 win=0.5831 total=$-1355.74 avg=$-0.241 roi=-4.82% median=$1.369
+created+2h dog_hold n=5629 avg_price=0.3736 win=0.3869 total=$2502.96 avg=$0.445 roi=8.89% median=$-5.000
+start-12h fav_hold n=6368 avg_price=0.6608 win=0.6511 total=$64.13 avg=$0.010 roi=0.20% median=$1.494
+start-12h dog_hold n=6368 avg_price=0.3392 win=0.3249 total=$-377.19 avg=$-0.059 roi=-1.18% median=$-5.000
+start-6h fav_hold n=6744 avg_price=0.6708 win=0.6656 total=$244.64 avg=$0.036 roi=0.73% median=$1.452
+start-6h dog_hold n=6744 avg_price=0.3292 win=0.3132 total=$-612.09 avg=$-0.091 roi=-1.82% median=$-5.000
+start-1h fav_hold n=6836 avg_price=0.6751 win=0.6703 total=$137.06 avg=$0.020 roi=0.40% median=$1.410
+start-1h dog_hold n=6836 avg_price=0.3249 win=0.3123 total=$-662.53 avg=$-0.097 roi=-1.94% median=$-5.000
+
+SPLIT BY ANCHOR/TARGET OVERALL
+created+30m target=0.50 n=4283 total=$471.96 avg=$0.110 roi=2.20% exit=82.35%
+created+30m target=0.55 n=4283 total=$500.21 avg=$0.117 roi=2.34% exit=74.32%
+created+30m target=0.60 n=4283 total=$668.46 avg=$0.156 roi=3.12% exit=69.06%
+created+30m target=0.65 n=4283 total=$630.46 avg=$0.147 roi=2.94% exit=63.23%
+created+30m target=0.70 n=4283 total=$521.96 avg=$0.122 roi=2.44% exit=57.67%
+created+2h target=0.50 n=5629 total=$400.80 avg=$0.071 roi=1.42% exit=76.51%
+created+2h target=0.55 n=5629 total=$234.81 avg=$0.042 roi=0.83% exit=67.79%
+created+2h target=0.60 n=5629 total=$411.30 avg=$0.073 roi=1.46% exit=62.91%
+created+2h target=0.65 n=5629 total=$396.31 avg=$0.070 roi=1.41% exit=57.63%
+created+2h target=0.70 n=5629 total=$276.81 avg=$0.049 roi=0.98% exit=52.69%
+start-12h target=0.50 n=6368 total=$159.88 avg=$0.025 roi=0.50% exit=66.06%
+start-12h target=0.55 n=6368 total=$-256.37 avg=$-0.040 roi=-0.81% exit=56.77%
+start-12h target=0.60 n=6368 total=$-289.62 avg=$-0.045 roi=-0.91% exit=51.68%
+start-12h target=0.65 n=6368 total=$-373.62 avg=$-0.059 roi=-1.17% exit=47.14%
+start-12h target=0.70 n=6368 total=$-541.12 avg=$-0.085 roi=-1.70% exit=42.93%
+start-6h target=0.50 n=6744 total=$319.86 avg=$0.047 roi=0.95% exit=64.80%
+start-6h target=0.55 n=6744 total=$-277.89 avg=$-0.041 roi=-0.82% exit=54.70%
+start-6h target=0.60 n=6744 total=$-303.64 avg=$-0.045 roi=-0.90% exit=49.87%
+start-6h target=0.65 n=6744 total=$-346.14 avg=$-0.051 roi=-1.03% exit=45.70%
+start-6h target=0.70 n=6744 total=$-562.64 avg=$-0.083 roi=-1.67% exit=41.44%
+start-1h target=0.50 n=6836 total=$385.76 avg=$0.056 roi=1.13% exit=64.23%
+start-1h target=0.55 n=6836 total=$-267.49 avg=$-0.039 roi=-0.78% exit=54.08%
+start-1h target=0.60 n=6836 total=$-283.24 avg=$-0.041 roi=-0.83% exit=49.33%
+start-1h target=0.65 n=6836 total=$-338.99 avg=$-0.050 roi=-0.99% exit=45.16%
+start-1h target=0.70 n=6836 total=$-539.24 avg=$-0.079 roi=-1.58% exit=41.03%
+
+TOP HOLD FILTERS BY TOTAL PROFIT
+created+2h dog vol=all fav=all n=5629 total=$2502.96 avg=$0.445 roi=8.89% median=$-5.000
+created+30m dog vol=all fav=0.50-0.80 n=4026 total=$2404.16 avg=$0.597 roi=11.94% median=$-5.000
+created+30m dog vol=all fav=all n=4283 total=$2340.82 avg=$0.547 roi=10.93% median=$-5.000
+created+30m dog vol=10k+ fav=all n=3151 total=$2139.33 avg=$0.679 roi=13.58% median=$-5.000
+created+2h dog vol=all fav=0.50-0.80 n=5156 total=$2119.12 avg=$0.411 roi=8.22% median=$-5.000
+created+30m dog vol=10k+ fav=0.50-0.80 n=2977 total=$1997.00 avg=$0.671 roi=13.42% median=$-5.000
+created+30m dog vol=50k+ fav=all n=2203 total=$1947.44 avg=$0.884 roi=17.68% median=$-5.000
+created+2h dog vol=10k+ fav=all n=4115 total=$1929.76 avg=$0.469 roi=9.38% median=$-5.000
+created+30m dog vol=50k+ fav=0.50-0.80 n=2083 total=$1774.24 avg=$0.852 roi=17.04% median=$-5.000
+created+2h dog vol=10k+ fav=0.50-0.80 n=3805 total=$1691.26 avg=$0.444 roi=8.89% median=$-5.000
+created+30m dog vol=all fav=0.55-0.75 n=1882 total=$1675.95 avg=$0.891 roi=17.81% median=$-5.000
+created+2h dog vol=50k+ fav=all n=2770 total=$1523.41 avg=$0.550 roi=11.00% median=$-5.000
+start-1h dog vol=100k+ fav=all n=2232 total=$1485.26 avg=$0.665 roi=13.31% median=$-5.000
+created+2h dog vol=all fav=0.55-0.75 n=3013 total=$1446.75 avg=$0.480 roi=9.60% median=$-5.000
+created+30m dog vol=all fav=0.55-0.70 n=1467 total=$1413.29 avg=$0.963 roi=19.27% median=$-5.000
+start-1h dog vol=50k+ fav=all n=3228 total=$1411.23 avg=$0.437 roi=8.74% median=$-5.000
+created+2h dog vol=50k+ fav=0.50-0.80 n=2563 total=$1361.28 avg=$0.531 roi=10.62% median=$-5.000
+created+30m dog vol=all fav=0.60-0.75 n=1421 total=$1337.28 avg=$0.941 roi=18.82% median=$-5.000
+start-6h dog vol=100k+ fav=all n=2232 total=$1326.43 avg=$0.594 roi=11.89% median=$-5.000
+created+30m dog vol=100k+ fav=all n=1597 total=$1319.12 avg=$0.826 roi=16.52% median=$-5.000
+created+30m dog vol=10k+ fav=0.55-0.75 n=1385 total=$1300.78 avg=$0.939 roi=18.78% median=$-5.000
+start-12h dog vol=50k+ fav=all n=3183 total=$1285.61 avg=$0.404 roi=8.08% median=$-5.000
+created+2h dog vol=all fav=0.60-0.75 n=2150 total=$1245.42 avg=$0.579 roi=11.59% median=$-5.000
+start-12h dog vol=100k+ fav=all n=2213 total=$1234.14 avg=$0.558 roi=11.15% median=$-5.000
+start-6h dog vol=50k+ fav=all n=3228 total=$1233.81 avg=$0.382 roi=7.64% median=$-5.000
+created+2h dog vol=10k+ fav=0.60-0.75 n=1608 total=$1211.79 avg=$0.754 roi=15.07% median=$-5.000
+created+30m dog vol=50k+ fav=0.55-0.75 n=1036 total=$1208.55 avg=$1.167 roi=23.33% median=$-5.000
+created+30m dog vol=100k+ fav=0.50-0.80 n=1503 total=$1197.41 avg=$0.797 roi=15.93% median=$-5.000
+created+2h dog vol=10k+ fav=0.55-0.75 n=2260 total=$1192.85 avg=$0.528 roi=10.56% median=$-5.000
+created+30m dog vol=10k+ fav=0.60-0.75 n=1057 total=$1190.99 avg=$1.127 roi=22.54% median=$-5.000
+
+TOP SPLIT FILTERS BY TOTAL PROFIT
+created+30m target=0.60 vol=all fav=0.50-0.80 n=4026 total=$670.80 avg=$0.167 roi=3.33% exit=72.11% median=$0.550
+created+30m target=0.60 vol=all fav=all n=4283 total=$668.46 avg=$0.156 roi=3.12% exit=69.06% median=$0.550
+created+30m target=0.65 vol=all fav=0.50-0.80 n=4026 total=$638.55 avg=$0.159 roi=3.17% exit=66.05% median=$0.800
+created+30m target=0.60 vol=10k+ fav=all n=3151 total=$632.56 avg=$0.201 roi=4.01% exit=70.93% median=$0.550
+created+30m target=0.65 vol=all fav=all n=4283 total=$630.46 avg=$0.147 roi=2.94% exit=63.23% median=$0.775
+created+30m target=0.65 vol=10k+ fav=all n=3151 total=$619.06 avg=$0.196 roi=3.93% exit=65.12% median=$0.800
+created+30m target=0.60 vol=10k+ fav=0.50-0.80 n=2977 total=$615.48 avg=$0.207 roi=4.13% exit=73.66% median=$0.575
+created+30m target=0.65 vol=10k+ fav=0.50-0.80 n=2977 total=$594.73 avg=$0.200 roi=4.00% exit=67.55% median=$0.800
+created+30m target=0.65 vol=50k+ fav=all n=2203 total=$568.98 avg=$0.258 roi=5.17% exit=66.36% median=$0.800
+created+30m target=0.60 vol=all fav=0.55-0.75 n=1882 total=$559.35 avg=$0.297 roi=5.94% exit=67.38% median=$0.975
+created+30m target=0.60 vol=50k+ fav=all n=2203 total=$557.48 avg=$0.253 roi=5.06% exit=71.95% median=$0.600
+created+30m target=0.70 vol=10k+ fav=all n=3151 total=$544.06 avg=$0.173 roi=3.45% exit=59.47% median=$1.025
+created+30m target=0.65 vol=50k+ fav=0.50-0.80 n=2083 total=$539.35 avg=$0.259 roi=5.18% exit=68.70% median=$0.825
+created+30m target=0.70 vol=all fav=0.50-0.80 n=4026 total=$535.30 avg=$0.133 roi=2.66% exit=60.26% median=$1.025
+created+30m target=0.60 vol=50k+ fav=0.50-0.80 n=2083 total=$532.60 avg=$0.256 roi=5.11% exit=74.56% median=$0.600
+created+30m target=0.70 vol=10k+ fav=0.50-0.80 n=2977 total=$526.98 avg=$0.177 roi=3.54% exit=61.74% median=$1.025
+created+30m target=0.70 vol=all fav=all n=4283 total=$521.96 avg=$0.122 roi=2.44% exit=57.67% median=$1.025
+created+30m target=0.65 vol=all fav=0.55-0.75 n=1882 total=$519.10 avg=$0.276 roi=5.52% exit=61.37% median=$1.150
+created+30m target=0.70 vol=50k+ fav=all n=2203 total=$505.48 avg=$0.229 roi=4.59% exit=60.51% median=$1.025
+created+30m target=0.55 vol=all fav=all n=4283 total=$500.21 avg=$0.117 roi=2.34% exit=74.32% median=$0.325
+created+30m target=0.70 vol=50k+ fav=0.50-0.80 n=2083 total=$482.10 avg=$0.231 roi=4.63% exit=62.70% median=$1.050
+created+30m target=0.55 vol=all fav=0.50-0.80 n=4026 total=$475.05 avg=$0.118 roi=2.36% exit=77.32% median=$0.325
+created+30m target=0.60 vol=all fav=0.60-0.75 n=1421 total=$474.95 avg=$0.334 roi=6.68% exit=64.53% median=$1.125
+created+30m target=0.50 vol=all fav=all n=4283 total=$471.96 avg=$0.110 roi=2.20% exit=82.35% median=$0.125
+created+30m target=0.65 vol=100k+ fav=all n=1597 total=$471.31 avg=$0.295 roi=5.90% exit=67.00% median=$0.825
+created+30m target=0.55 vol=all fav=0.55-0.75 n=1882 total=$469.10 avg=$0.249 roi=4.99% exit=72.00% median=$0.775
+created+30m target=0.55 vol=10k+ fav=all n=3151 total=$467.81 avg=$0.148 roi=2.97% exit=75.88% median=$0.325
+created+30m target=0.60 vol=100k+ fav=all n=1597 total=$463.31 avg=$0.290 roi=5.80% exit=72.57% median=$0.625
+created+30m target=0.60 vol=all fav=0.55-0.70 n=1467 total=$456.03 avg=$0.311 roi=6.22% exit=71.78% median=$0.975
+created+30m target=0.70 vol=100k+ fav=all n=1597 total=$450.31 avg=$0.282 roi=5.64% exit=61.62% median=$1.050
+created+30m target=0.65 vol=all fav=0.55-0.70 n=1467 total=$449.78 avg=$0.307 roi=6.13% exit=65.92% median=$1.150
+created+30m target=0.65 vol=100k+ fav=0.50-0.80 n=1503 total=$448.05 avg=$0.298 roi=5.96% exit=69.53% median=$0.850
+created+30m target=0.70 vol=all fav=0.55-0.75 n=1882 total=$446.35 avg=$0.237 roi=4.74% exit=55.58% median=$1.325
+created+30m target=0.60 vol=100k+ fav=0.50-0.80 n=1503 total=$443.30 avg=$0.295 roi=5.90% exit=75.38% median=$0.625
+created+30m target=0.55 vol=10k+ fav=0.50-0.80 n=2977 total=$441.98 avg=$0.148 roi=2.97% exit=78.67% median=$0.350
+
+TOP SPLIT FILTERS BY ROI n>=200
+created+30m target=0.70 vol=100k+ fav=0.60-0.70 n=429 total=$205.97 avg=$0.480 roi=9.60% exit=62.47% median=$1.575
+created+30m target=0.65 vol=100k+ fav=0.60-0.70 n=429 total=$202.22 avg=$0.471 roi=9.43% exit=67.37% median=$1.350
+created+30m target=0.70 vol=50k+ fav=0.60-0.70 n=567 total=$263.05 avg=$0.464 roi=9.28% exit=62.08% median=$1.575
+created+30m target=0.65 vol=50k+ fav=0.60-0.70 n=567 total=$261.05 avg=$0.460 roi=9.21% exit=67.02% median=$1.350
+created+30m target=0.60 vol=100k+ fav=0.60-0.70 n=429 total=$187.47 avg=$0.437 roi=8.74% exit=72.03% median=$1.125
+created+30m target=0.60 vol=100k+ fav=0.60-0.75 n=604 total=$262.38 avg=$0.434 roi=8.69% exit=68.05% median=$1.162
+created+30m target=0.70 vol=100k+ fav=0.55-0.70 n=612 total=$259.70 avg=$0.424 roi=8.49% exit=64.54% median=$1.412
+created+30m target=0.70 vol=100k+ fav=0.60-0.75 n=604 total=$254.87 avg=$0.422 roi=8.44% exit=57.62% median=$1.575
+created+30m target=0.65 vol=10k+ fav=0.60-0.70 n=757 total=$318.98 avg=$0.421 roi=8.43% exit=65.52% median=$1.350
+created+30m target=0.65 vol=100k+ fav=0.60-0.75 n=604 total=$253.87 avg=$0.420 roi=8.41% exit=62.25% median=$1.350
+created+30m target=0.65 vol=50k+ fav=0.60-0.75 n=796 total=$334.33 avg=$0.420 roi=8.40% exit=62.06% median=$1.350
+created+30m target=0.60 vol=50k+ fav=0.60-0.75 n=796 total=$331.83 avg=$0.417 roi=8.34% exit=67.34% median=$1.150
+created+30m target=0.60 vol=50k+ fav=0.60-0.70 n=567 total=$236.05 avg=$0.416 roi=8.33% exit=71.43% median=$1.125
+created+30m target=0.70 vol=10k+ fav=0.60-0.70 n=757 total=$314.48 avg=$0.415 roi=8.31% exit=60.11% median=$1.575
+created+30m target=0.65 vol=100k+ fav=0.55-0.70 n=612 total=$253.45 avg=$0.414 roi=8.28% exit=69.44% median=$1.200
+created+30m target=0.60 vol=100k+ fav=0.65-0.75 n=386 total=$159.05 avg=$0.412 roi=8.24% exit=62.69% median=$1.300
+created+30m target=0.70 vol=50k+ fav=0.60-0.75 n=796 total=$326.33 avg=$0.410 roi=8.20% exit=57.16% median=$1.550
+created+30m target=0.70 vol=100k+ fav=0.55-0.75 n=787 total=$308.60 avg=$0.392 roi=7.84% exit=60.36% median=$1.400
+created+30m target=0.60 vol=10k+ fav=0.60-0.70 n=757 total=$294.98 avg=$0.390 roi=7.79% exit=70.15% median=$1.125
+created+30m target=0.65 vol=100k+ fav=0.55-0.75 n=787 total=$305.10 avg=$0.388 roi=7.75% exit=65.06% median=$1.200
+created+30m target=0.60 vol=100k+ fav=0.55-0.75 n=787 total=$303.60 avg=$0.386 roi=7.72% exit=70.52% median=$1.025
+created+30m target=0.55 vol=100k+ fav=0.65-0.75 n=386 total=$148.05 avg=$0.384 roi=7.67% exit=67.36% median=$1.075
+created+30m target=0.60 vol=50k+ fav=0.65-0.75 n=502 total=$191.28 avg=$0.381 roi=7.62% exit=61.35% median=$1.300
+created+30m target=0.65 vol=10k+ fav=0.60-0.75 n=1057 total=$395.90 avg=$0.375 roi=7.49% exit=60.64% median=$1.350
+created+30m target=0.60 vol=10k+ fav=0.60-0.75 n=1057 total=$395.65 avg=$0.374 roi=7.49% exit=65.85% median=$1.150

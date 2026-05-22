@@ -1,0 +1,2 @@
+usable_results 1
+BUCKET 0.90-1.00 n=1 avg_price=0.9995 win_rate=1.0000 profit_per_share=0.0005 roi_on_cost=0.0005

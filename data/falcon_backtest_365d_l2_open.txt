@@ -1,0 +1,130 @@
+settings {'days_back': 365, 'markets_considered': 2000, 'usable_entries': 181, 'entry_delay_minutes': 0, 'size': 5.0, 'dog_targets': [0.4, 0.45, 0.5, 0.55, 0.6, 0.65, 0.7]}
+skip_counts {'favorite_bid_outside_50_80': 91, 'insufficient_entry_depth_for_size': 6, 'missing_falcon_l2_for_one_or_both_tokens': 1722}
+
+== all n=181 ==
+avg_volume 194609.13 avg_fav_bid 0.6392 avg_fav_ask 0.654 avg_min_fav_ask 0.3604 avg_fav_ask_dip 0.2936 fav_win_rate 65.19%
+direct_buy_fav_hold avg_roi=-0.44% median_roi=31.58%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=-0.44%
+direct_fav_limit_entry open_ask-0.02 fill_rate=79.56% avg_roi_counting_misses=-6.28%
+direct_fav_limit_entry open_ask-0.05 fill_rate=74.59% avg_roi_counting_misses=-5.43%
+direct_fav_limit_entry open_ask-0.10 fill_rate=67.40% avg_roi_counting_misses=-4.69%
+direct_fav_limit_entry open_ask-0.15 fill_rate=57.46% avg_roi_counting_misses=-8.81%
+dog@0.40 split_hold_fav=-1.99% split_sell_fav_now=-3.26% dog_fill_rate=72.93%
+dog@0.45 split_hold_fav=-2.29% split_sell_fav_now=-3.56% dog_fill_rate=66.85%
+dog@0.50 split_hold_fav=-1.79% split_sell_fav_now=-3.06% dog_fill_rate=56.91%
+dog@0.55 split_hold_fav=-3.64% split_sell_fav_now=-4.91% dog_fill_rate=49.17%
+dog@0.60 split_hold_fav=-4.64% split_sell_fav_now=-5.91% dog_fill_rate=43.65%
+dog@0.65 split_hold_fav=-3.75% split_sell_fav_now=-5.02% dog_fill_rate=41.99%
+dog@0.70 split_hold_fav=-3.13% split_sell_fav_now=-4.40% dog_fill_rate=39.78%
+
+== volume <10k n=1 ==
+avg_volume 9925.65 avg_fav_bid 0.67 avg_fav_ask 0.68 avg_min_fav_ask 0.001 avg_fav_ask_dip 0.679 fav_win_rate 0.00%
+direct_buy_fav_hold avg_roi=-100.00% median_roi=-100.00%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=-100.00%
+direct_fav_limit_entry open_ask-0.02 fill_rate=100.00% avg_roi_counting_misses=-100.00%
+direct_fav_limit_entry open_ask-0.05 fill_rate=100.00% avg_roi_counting_misses=-100.00%
+direct_fav_limit_entry open_ask-0.10 fill_rate=100.00% avg_roi_counting_misses=-100.00%
+direct_fav_limit_entry open_ask-0.15 fill_rate=100.00% avg_roi_counting_misses=-100.00%
+dog@0.40 split_hold_fav=-59.00% split_sell_fav_now=8.00% dog_fill_rate=100.00%
+dog@0.45 split_hold_fav=-53.00% split_sell_fav_now=14.00% dog_fill_rate=100.00%
+dog@0.50 split_hold_fav=-50.00% split_sell_fav_now=17.00% dog_fill_rate=100.00%
+dog@0.55 split_hold_fav=-42.00% split_sell_fav_now=25.00% dog_fill_rate=100.00%
+dog@0.60 split_hold_fav=-38.00% split_sell_fav_now=29.00% dog_fill_rate=100.00%
+dog@0.65 split_hold_fav=-30.00% split_sell_fav_now=37.00% dog_fill_rate=100.00%
+dog@0.70 split_hold_fav=-30.00% split_sell_fav_now=37.00% dog_fill_rate=100.00%
+
+== volume 10k-50k n=31 ==
+avg_volume 28777.48 avg_fav_bid 0.6349 avg_fav_ask 0.6568 avg_min_fav_ask 0.4664 avg_fav_ask_dip 0.1904 fav_win_rate 77.42%
+direct_buy_fav_hold avg_roi=16.69% median_roi=42.86%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=16.69%
+direct_fav_limit_entry open_ask-0.02 fill_rate=67.74% avg_roi_counting_misses=1.77%
+direct_fav_limit_entry open_ask-0.05 fill_rate=61.29% avg_roi_counting_misses=1.02%
+direct_fav_limit_entry open_ask-0.10 fill_rate=48.39% avg_roi_counting_misses=-2.37%
+direct_fav_limit_entry open_ask-0.15 fill_rate=38.71% avg_roi_counting_misses=-8.35%
+dog@0.40 split_hold_fav=0.92% split_sell_fav_now=-13.01% dog_fill_rate=54.84%
+dog@0.45 split_hold_fav=0.52% split_sell_fav_now=-13.41% dog_fill_rate=48.39%
+dog@0.50 split_hold_fav=-0.23% split_sell_fav_now=-14.16% dog_fill_rate=41.94%
+dog@0.55 split_hold_fav=-3.68% split_sell_fav_now=-17.61% dog_fill_rate=32.26%
+dog@0.60 split_hold_fav=-6.32% split_sell_fav_now=-20.25% dog_fill_rate=25.81%
+dog@0.65 split_hold_fav=-7.68% split_sell_fav_now=-21.61% dog_fill_rate=22.58%
+dog@0.70 split_hold_fav=-6.16% split_sell_fav_now=-20.09% dog_fill_rate=22.58%
+
+== volume 50k-100k n=36 ==
+avg_volume 76082.93 avg_fav_bid 0.6286 avg_fav_ask 0.6428 avg_min_fav_ask 0.3303 avg_fav_ask_dip 0.3124 fav_win_rate 63.89%
+direct_buy_fav_hold avg_roi=-2.27% median_roi=32.46%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=-2.27%
+direct_fav_limit_entry open_ask-0.02 fill_rate=88.89% avg_roi_counting_misses=0.39%
+direct_fav_limit_entry open_ask-0.05 fill_rate=86.11% avg_roi_counting_misses=2.98%
+direct_fav_limit_entry open_ask-0.10 fill_rate=80.56% avg_roi_counting_misses=6.74%
+direct_fav_limit_entry open_ask-0.15 fill_rate=72.22% avg_roi_counting_misses=9.52%
+dog@0.40 split_hold_fav=0.42% split_sell_fav_now=-0.61% dog_fill_rate=83.33%
+dog@0.45 split_hold_fav=-1.72% split_sell_fav_now=-2.75% dog_fill_rate=72.22%
+dog@0.50 split_hold_fav=2.39% split_sell_fav_now=1.36% dog_fill_rate=66.67%
+dog@0.55 split_hold_fav=-2.33% split_sell_fav_now=-3.36% dog_fill_rate=52.78%
+dog@0.60 split_hold_fav=-2.58% split_sell_fav_now=-3.61% dog_fill_rate=47.22%
+dog@0.65 split_hold_fav=-3.06% split_sell_fav_now=-4.08% dog_fill_rate=44.44%
+dog@0.70 split_hold_fav=-4.04% split_sell_fav_now=-5.07% dog_fill_rate=38.89%
+
+== volume >=100k n=113 ==
+avg_volume 279497.69 avg_fav_bid 0.6435 avg_fav_ask 0.6566 avg_min_fav_ask 0.3441 avg_fav_ask_dip 0.3125 fav_win_rate 62.83%
+direct_buy_fav_hold avg_roi=-3.68% median_roi=29.87%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=-3.68%
+direct_fav_limit_entry open_ask-0.02 fill_rate=79.65% avg_roi_counting_misses=-9.79%
+direct_fav_limit_entry open_ask-0.05 fill_rate=74.34% avg_roi_counting_misses=-9.04%
+direct_fav_limit_entry open_ask-0.10 fill_rate=68.14% avg_roi_counting_misses=-8.13%
+direct_fav_limit_entry open_ask-0.15 fill_rate=57.52% avg_roi_counting_misses=-13.97%
+dog@0.40 split_hold_fav=-3.05% split_sell_fav_now=-1.53% dog_fill_rate=74.34%
+dog@0.45 split_hold_fav=-2.78% split_sell_fav_now=-1.26% dog_fill_rate=69.91%
+dog@0.50 split_hold_fav=-3.13% split_sell_fav_now=-1.60% dog_fill_rate=57.52%
+dog@0.55 split_hold_fav=-3.71% split_sell_fav_now=-2.19% dog_fill_rate=52.21%
+dog@0.60 split_hold_fav=-4.54% split_sell_fav_now=-3.02% dog_fill_rate=46.90%
+dog@0.65 split_hold_fav=-2.66% split_sell_fav_now=-1.14% dog_fill_rate=46.02%
+dog@0.70 split_hold_fav=-1.78% split_sell_fav_now=-0.26% dog_fill_rate=44.25%
+
+== favorite .50-.60 n=72 ==
+avg_volume 230654.52 avg_fav_bid 0.5456 avg_fav_ask 0.5593 avg_min_fav_ask 0.2254 avg_fav_ask_dip 0.3339 fav_win_rate 51.39%
+direct_buy_fav_hold avg_roi=-7.19% median_roi=66.67%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=-7.19%
+direct_fav_limit_entry open_ask-0.02 fill_rate=83.33% avg_roi_counting_misses=-11.05%
+direct_fav_limit_entry open_ask-0.05 fill_rate=80.56% avg_roi_counting_misses=-9.13%
+direct_fav_limit_entry open_ask-0.10 fill_rate=75.00% avg_roi_counting_misses=-8.02%
+direct_fav_limit_entry open_ask-0.15 fill_rate=65.28% avg_roi_counting_misses=-14.32%
+dog@0.40 split_hold_fav=-5.32% split_sell_fav_now=-2.16% dog_fill_rate=95.83%
+dog@0.45 split_hold_fav=-4.95% split_sell_fav_now=-1.79% dog_fill_rate=90.28%
+dog@0.50 split_hold_fav=-1.84% split_sell_fav_now=1.33% dog_fill_rate=79.17%
+dog@0.55 split_hold_fav=-2.09% split_sell_fav_now=1.08% dog_fill_rate=72.22%
+dog@0.60 split_hold_fav=-3.44% split_sell_fav_now=-0.27% dog_fill_rate=65.28%
+dog@0.65 split_hold_fav=-3.61% split_sell_fav_now=-0.44% dog_fill_rate=61.11%
+dog@0.70 split_hold_fav=-4.12% split_sell_fav_now=-0.95% dog_fill_rate=55.56%
+
+== favorite .60-.70 n=49 ==
+avg_volume 154001.35 avg_fav_bid 0.6418 avg_fav_ask 0.6571 avg_min_fav_ask 0.3723 avg_fav_ask_dip 0.2848 fav_win_rate 69.39%
+direct_buy_fav_hold avg_roi=6.06% median_roi=44.93%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=6.06%
+direct_fav_limit_entry open_ask-0.02 fill_rate=79.59% avg_roi_counting_misses=-2.46%
+direct_fav_limit_entry open_ask-0.05 fill_rate=75.51% avg_roi_counting_misses=-1.71%
+direct_fav_limit_entry open_ask-0.10 fill_rate=69.39% avg_roi_counting_misses=-0.08%
+direct_fav_limit_entry open_ask-0.15 fill_rate=57.14% avg_roi_counting_misses=-4.64%
+dog@0.40 split_hold_fav=3.20% split_sell_fav_now=-2.00% dog_fill_rate=77.55%
+dog@0.45 split_hold_fav=1.86% split_sell_fav_now=-3.35% dog_fill_rate=67.35%
+dog@0.50 split_hold_fav=0.94% split_sell_fav_now=-4.27% dog_fill_rate=55.10%
+dog@0.55 split_hold_fav=-3.57% split_sell_fav_now=-8.78% dog_fill_rate=42.86%
+dog@0.60 split_hold_fav=-4.78% split_sell_fav_now=-9.98% dog_fill_rate=36.73%
+dog@0.65 split_hold_fav=-2.37% split_sell_fav_now=-7.57% dog_fill_rate=36.73%
+dog@0.70 split_hold_fav=-1.21% split_sell_fav_now=-6.42% dog_fill_rate=36.73%
+
+== favorite .70-.80 n=60 ==
+avg_volume 184517.67 avg_fav_bid 0.7495 avg_fav_ask 0.765 avg_min_fav_ask 0.5126 avg_fav_ask_dip 0.2524 fav_win_rate 78.33%
+direct_buy_fav_hold avg_roi=2.34% median_roi=28.21%
+direct_fav_limit_entry open_ask-0.00 fill_rate=100.00% avg_roi_counting_misses=2.34%
+direct_fav_limit_entry open_ask-0.02 fill_rate=75.00% avg_roi_counting_misses=-3.69%
+direct_fav_limit_entry open_ask-0.05 fill_rate=66.67% avg_roi_counting_misses=-4.03%
+direct_fav_limit_entry open_ask-0.10 fill_rate=56.67% avg_roi_counting_misses=-4.47%
+direct_fav_limit_entry open_ask-0.15 fill_rate=48.33% avg_roi_counting_misses=-5.60%
+dog@0.40 split_hold_fav=-2.23% split_sell_fav_now=-5.62% dog_fill_rate=41.67%
+dog@0.45 split_hold_fav=-2.47% split_sell_fav_now=-5.85% dog_fill_rate=38.33%
+dog@0.50 split_hold_fav=-3.97% split_sell_fav_now=-7.35% dog_fill_rate=31.67%
+dog@0.55 split_hold_fav=-5.57% split_sell_fav_now=-8.96% dog_fill_rate=26.67%
+dog@0.60 split_hold_fav=-5.97% split_sell_fav_now=-9.35% dog_fill_rate=23.33%
+dog@0.65 split_hold_fav=-5.05% split_sell_fav_now=-8.44% dog_fill_rate=23.33%
+dog@0.70 split_hold_fav=-3.52% split_sell_fav_now=-6.90% dog_fill_rate=23.33%

@@ -1,0 +1,14 @@
+closed_tennis_match_markets 7551
+usable_entry_within_60m 496
+BUCKET 0.50-0.55 n=5 avg_price=0.5360 win_rate=0.4000 profit_per_share=-0.1360 roi_on_cost=-0.2661 median_roi=-1.0000
+BUCKET 0.55-0.60 n=76 avg_price=0.5722 win_rate=0.9737 profit_per_share=0.4014 roi_on_cost=0.7045 median_roi=0.7391
+BUCKET 0.60-0.65 n=70 avg_price=0.6241 win_rate=1.0000 profit_per_share=0.3759 roi_on_cost=0.6032 median_roi=0.6000
+BUCKET 0.65-0.70 n=61 avg_price=0.6730 win_rate=0.9836 profit_per_share=0.3107 roi_on_cost=0.4630 median_roi=0.4815
+BUCKET 0.70-0.75 n=77 avg_price=0.7211 win_rate=1.0000 profit_per_share=0.2789 roi_on_cost=0.3874 median_roi=0.3889
+BUCKET 0.75-0.80 n=50 avg_price=0.7721 win_rate=1.0000 profit_per_share=0.2279 roi_on_cost=0.2956 median_roi=0.2903
+BUCKET 0.50-0.60 n=81 avg_price=0.5700 win_rate=0.9383 profit_per_share=0.3683 roi_on_cost=0.6446 median_roi=0.7391
+BUCKET 0.60-0.70 n=131 avg_price=0.6469 win_rate=0.9924 profit_per_share=0.3455 roi_on_cost=0.5379 median_roi=0.5504
+BUCKET 0.70-0.80 n=127 avg_price=0.7412 win_rate=1.0000 profit_per_share=0.2588 roi_on_cost=0.3512 median_roi=0.3514
+BUCKET 0.50-0.80 n=339 avg_price=0.6638 win_rate=0.9823 profit_per_share=0.3185 roi_on_cost=0.4935 median_roi=0.5038
+BUCKET 0.80-0.90 n=83 avg_price=0.8423 win_rate=1.0000 profit_per_share=0.1577 roi_on_cost=0.1888 median_roi=0.1905
+BUCKET 0.90-1.00 n=74 avg_price=0.9557 win_rate=1.0000 profit_per_share=0.0443 roi_on_cost=0.0474 median_roi=0.0417

@@ -1,0 +1,15 @@
+usable_results 49
+threshold 0.55
+both_sides_hit_threshold 5/49 0.1020
+FAV_BUCKET 0.50-0.55 n=30 both_hit=0.1333 avg_fav_price=0.5050 avg_max_token=0.7697
+FAV_BUCKET 0.55-0.60 n=1 both_hit=0.0000 avg_fav_price=0.5750 avg_max_token=0.6250
+FAV_BUCKET 0.60-0.65 n=1 both_hit=0.0000 avg_fav_price=0.6450 avg_max_token=0.6500
+FAV_BUCKET 0.65-0.70 n=1 both_hit=0.0000 avg_fav_price=0.6600 avg_max_token=0.6700
+FAV_BUCKET 0.70-0.75 n=1 both_hit=0.0000 avg_fav_price=0.7450 avg_max_token=0.9150
+FAV_BUCKET 0.75-0.80 n=2 both_hit=0.0000 avg_fav_price=0.7575 avg_max_token=0.7575
+FAV_BUCKET 0.80-0.90 n=4 both_hit=0.2500 avg_fav_price=0.8587 avg_max_token=0.8788
+FAV_BUCKET 0.90-1.00 n=9 both_hit=0.0000 avg_fav_price=0.9394 avg_max_token=0.9494
+VOLUME_BUCKET lt10k n=4 both_hit=0.2500
+VOLUME_BUCKET 10k_50k n=25 both_hit=0.1600
+VOLUME_BUCKET 50k_100k n=7 both_hit=0.0000
+VOLUME_BUCKET 100k_plus n=13 both_hit=0.0000
