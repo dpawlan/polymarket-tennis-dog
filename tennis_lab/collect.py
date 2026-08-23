@@ -6,6 +6,12 @@ from pathlib import Path
 
 import httpx
 
+from .match_state import (
+    build_match_state,
+    fetch_live_matches,
+    match_live_match,
+    resolve_api_key,
+)
 from .polymarket import (
     Market,
     fetch_order_book,
@@ -15,6 +21,7 @@ from .polymarket import (
 from .storage import (
     get_position,
     insert_book_snapshot,
+    insert_match_state_snapshot,
     insert_position,
     mark_underdog_sold,
     session,
@@ -60,6 +67,30 @@ def collect_once(args: argparse.Namespace) -> None:
         skipped = 0
         captured_at = utc_now_iso()
 
+        # Observe-only live match-state enrichment. One Live Tennis API call per
+        # cycle (free tier: 30/min, 100/day); any failure is logged and the
+        # cycle proceeds on book data alone — match state never gates trading.
+        live_matches: list[dict] = []
+        match_state_api_key = ""
+        if args.with_match_state:
+            match_state_api_key = resolve_api_key(args.match_state_api_key)
+            if not match_state_api_key:
+                print(
+                    f"{utc_now_iso()} match-state disabled: no API key "
+                    "(set LIVETENNIS_API_KEY or --match-state-api-key)"
+                )
+            else:
+                try:
+                    live_matches = fetch_live_matches(
+                        client, api_key=match_state_api_key
+                    )
+                    print(
+                        f"{utc_now_iso()} match-state: {len(live_matches)} live matches"
+                    )
+                except (httpx.HTTPError, RuntimeError) as exc:
+                    print(f"{utc_now_iso()} match-state fetch failed: {exc}")
+                    live_matches = []
+
         for market in markets[: args.max_markets or None]:
             upsert_market(conn, market, seen_at=captured_at)
             try:
@@ -84,6 +115,29 @@ def collect_once(args: argparse.Namespace) -> None:
                 book=book_b,
                 captured_at=captured_at,
             )
+
+            if live_matches:
+                link = match_live_match(
+                    market,
+                    live_matches,
+                    threshold=args.match_state_min_confidence,
+                )
+                if link is not None:
+                    state = build_match_state(market, link)
+                    insert_match_state_snapshot(
+                        conn,
+                        market_slug=market.slug,
+                        state=state,
+                        captured_at=captured_at,
+                    )
+                    if args.verbose:
+                        bp = {True: "BP", False: "-", None: "?"}[state.break_point]
+                        print(
+                            f"match-state {market.slug}: "
+                            f"sets={state.sets_a}-{state.sets_b} "
+                            f"server={state.server_label} bp={bp} "
+                            f"status={state.status} conf={state.confidence}"
+                        )
 
             position = get_position(conn, market.slug)
             if position is None:
@@ -178,6 +232,27 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--gamma-pages", type=int, default=4)
     parser.add_argument("--timeout-seconds", type=float, default=10.0)
     parser.add_argument("--discovery-backoff-seconds", type=float, default=300.0)
+    parser.add_argument(
+        "--with-match-state",
+        action="store_true",
+        help=(
+            "Enrich each market with live match state (score/server/break-point/"
+            "retirement) from the Live Tennis API. Observe-only; one API call per "
+            "cycle. Requires LIVETENNIS_API_KEY or --match-state-api-key."
+        ),
+    )
+    parser.add_argument(
+        "--match-state-api-key",
+        type=str,
+        default=None,
+        help="Live Tennis API key (overrides the LIVETENNIS_API_KEY env var).",
+    )
+    parser.add_argument(
+        "--match-state-min-confidence",
+        type=float,
+        default=0.70,
+        help="Minimum name-agreement score to pair a market with a live match.",
+    )
     parser.add_argument("--verbose", action="store_true")
     return parser.parse_args()
 

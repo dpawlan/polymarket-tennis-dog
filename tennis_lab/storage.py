@@ -6,6 +6,7 @@ from contextlib import contextmanager
 from pathlib import Path
 from typing import Iterator
 
+from .match_state import MatchState
 from .polymarket import Market, OrderBook, utc_now_iso
 
 SCHEMA = """
@@ -37,6 +38,33 @@ CREATE TABLE IF NOT EXISTS book_snapshots (
 
 CREATE INDEX IF NOT EXISTS idx_book_snapshots_market_time
   ON book_snapshots(market_slug, captured_at);
+
+CREATE TABLE IF NOT EXISTS match_state_snapshots (
+  id INTEGER PRIMARY KEY,
+  captured_at TEXT NOT NULL,
+  market_slug TEXT NOT NULL,
+  match_id INTEGER,
+  status TEXT,
+  event_status TEXT,
+  sets_a INTEGER,
+  sets_b INTEGER,
+  games_a INTEGER,
+  games_b INTEGER,
+  points_a TEXT,
+  points_b TEXT,
+  server_label TEXT,
+  is_tiebreak INTEGER NOT NULL,
+  break_point INTEGER,
+  retired INTEGER NOT NULL,
+  walkover INTEGER NOT NULL,
+  winner_label TEXT,
+  confidence REAL,
+  method TEXT,
+  source_timestamp TEXT
+);
+
+CREATE INDEX IF NOT EXISTS idx_match_state_market_time
+  ON match_state_snapshots(market_slug, captured_at);
 
 CREATE TABLE IF NOT EXISTS paper_positions (
   id INTEGER PRIMARY KEY,
@@ -153,6 +181,51 @@ def insert_book_snapshot(
             book.best_ask,
             json.dumps([[level.price, level.size] for level in book.bids]),
             json.dumps([[level.price, level.size] for level in book.asks]),
+        ),
+    )
+
+
+def _bool_int(value: bool | None) -> int | None:
+    return None if value is None else int(bool(value))
+
+
+def insert_match_state_snapshot(
+    conn: sqlite3.Connection,
+    *,
+    market_slug: str,
+    state: MatchState,
+    captured_at: str,
+) -> None:
+    conn.execute(
+        """
+        INSERT INTO match_state_snapshots (
+          captured_at, market_slug, match_id, status, event_status,
+          sets_a, sets_b, games_a, games_b, points_a, points_b,
+          server_label, is_tiebreak, break_point, retired, walkover,
+          winner_label, confidence, method, source_timestamp
+        ) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)
+        """,
+        (
+            captured_at,
+            market_slug,
+            state.match_id,
+            state.status,
+            state.event_status,
+            state.sets_a,
+            state.sets_b,
+            state.games_a,
+            state.games_b,
+            state.points_a,
+            state.points_b,
+            state.server_label,
+            _bool_int(state.is_tiebreak),
+            _bool_int(state.break_point),
+            _bool_int(state.retired),
+            _bool_int(state.walkover),
+            state.winner_label,
+            state.confidence,
+            state.method,
+            state.source_timestamp,
         ),
     )
 
